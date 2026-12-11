@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Learning Archive — Ke Shao</title>
+<meta content="A personal archive of reflections, process notes, readings, and small discoveries." name="description"/>
+<meta content="Ke Shao" name="author"/>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/index.css" rel="stylesheet"/>
+<style>
+.final-assignment-feature {
+  margin: 0 0 2rem;
+  padding: clamp(1.1rem, 2.5vw, 2rem);
+  border: 1px solid rgba(245, 158, 11, .42);
+  border-left: 3px solid #F59E0B;
+  border-radius: 12px;
+  background: #12121A;
+}
+.final-assignment-heading h3 {
+  margin: .55rem 0 .75rem;
+  color: #F2ECD2;
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+}
+.final-assignment-heading p {
+  max-width: 75ch;
+}
+.final-assignment-download {
+  margin: 1rem 0 .55rem;
+}
+.final-assignment-download a {
+  color: #F59E0B;
+  font-weight: 600;
+  text-decoration: none;
+}
+.final-assignment-download a:hover {
+  text-decoration: underline;
+}
+.final-assignment-note {
+  color: #aaaab5;
+  font-size: .88rem;
+}
+.final-assignment-gallery {
+  margin-top: 1.4rem;
+}
+.final-assignment-gallery .journal-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+.final-assignment-gallery .journal-figure figcaption {
+  color: #aaaab5;
+  font-size: .85rem;
+  margin-top: .55rem;
+}
+</style>
+<style>
+.weekly-index-heading{margin:1.3rem 0 1rem}.weekly-index-heading h3{color:#F2ECD2;margin:.2rem 0 .45rem;font-family:'Space Grotesk',sans-serif}.weekly-index-heading p{color:#a1a1aa}
+.week-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.8rem;margin:1rem 0 2rem}
+.week-card{display:flex;flex-direction:column;gap:.65rem;padding:1rem;background:#12121A;border:1px solid rgba(245,158,11,.2);border-radius:10px;text-decoration:none;min-height:112px;transition:transform .2s,border-color .2s}
+.week-card:hover{transform:translateY(-2px);border-color:#F59E0B}.week-card-kicker{font:500 .72rem 'JetBrains Mono',monospace;color:#F59E0B}.week-card strong{color:#F2ECD2;line-height:1.35}.week-card-link{font:500 .68rem 'JetBrains Mono',monospace;color:#a1a1aa;margin-top:auto}.week-card-empty{opacity:.55}
+.cat-introduction {
+  max-width: 68ch;
+  margin-top: 1rem;
+  padding-left: 1rem;
+  border-left: 2px solid #F59E0B;
+}
+</style></head>
+<body>
+<!-- 01. Welcome Screen -->
+<section class="welcome-screen" id="welcome">
+<div class="welcome-content">
+<div class="welcome-intro">
+<p class="welcome-label">THE LEARNING ARCHIVE</p>
+<h1>My learning, <span class="amber">in progress.</span></h1>
+<p class="welcome-description">
+        Hi, I’m Ke Shao — you can call me Coco. This is my personal learning archive: a place for reflections, experiments, reading notes, and ideas in progress. Explore
+        <a class="inline-jump-link" href="#reflections">Reflections</a>,
+        <a class="inline-jump-link" href="#journal">Journal</a>,
+        <a class="inline-jump-link" href="#reading">Reading</a>, or
+        <a class="inline-jump-link" href="#talk-to-me">Talk to Me</a>.
+      </p>
+<p class="welcome-description cat-introduction">
+        Meet my little pixel-art cat! I made this illustration based on my own cat photo to give the archive a more personal touch. I then used CSS for its gentle floating animation and JavaScript for the interactive menu. Click the cat to open the menu, or choose “Love” to give it a little virtual pet and see a heart animation. It is a small creative experiment alongside my learning work.
+      </p>
+</div>
+<div aria-hidden="true" class="hero-atmosphere">
+<div class="orbit orbit-one"></div>
+<div class="orbit orbit-two"></div>
+<div class="orbit orbit-three"></div>
+<div class="orbit-core"><span class="core-star">✳</span></div>
+<span class="orbit-label orbit-label-top">IDEAS / NOTES / DISCOVERIES</span>
+<span class="orbit-label orbit-label-bottom">AN OPEN, ONGOING ARCHIVE</span>
+<span class="orbit-dot dot-one"></span>
+<span class="orbit-dot dot-two"></span>
+<span class="orbit-dot dot-three"></span>
+</div>
+<div class="welcome-directory">
+<div class="welcome-grid">
+<a class="welcome-card" href="#reflections">
+<span class="card-number">01</span>
+<h4>Reflections</h4>
+<p>Weekly summaries and critical reflections on semester workshops.</p>
+<span class="card-link">READ REFLECTIONS →</span>
+</a>
+<a class="welcome-card" href="#journal">
+<span class="card-number">02</span>
+<h4>Journal</h4>
+<p>Website-building diaries, design screenshots, and hands-on practice records.</p>
+<span class="card-link">OPEN JOURNAL →</span>
+</a>
+<a class="welcome-card" href="#reading">
+<span class="card-number">03</span>
+<h4>Reading</h4>
+<p>Weekly academic reading notes and references organized for quick lookup.</p>
+<span class="card-link">OPEN READING →</span>
+</a>
+<a class="welcome-card" href="#talk-to-me">
+<span class="card-number">04</span>
+<h4>Talk to Me</h4>
+<p>A little bit about my background, interests, and learning journey.</p>
+<span class="card-link">TALK TO ME →</span>
+</a>
+</div>
+</div>
+<a class="btn welcome-enter" href="#archive">
+      EXPLORE THE ARCHIVE ↓
+    </a>
+</div>
+</section>
+<!-- 02. Main Archive -->
+<main class="archive-desktop" id="archive">
+<aside class="navigation">
+<header class="site-header">
+<a class="site-logo" href="#welcome">The Learning Archive</a>
+</header>
+<nav aria-label="Main navigation" class="archive-navigation">
+<a href="#reflections">Reflections</a>
+<a href="#journal">Journal</a>
+<a href="#reading">Reading</a>
+<a href="#talk-to-me">Talk to Me</a>
+</nav>
+</aside>
+<div aria-label="Archive overview" class="archive-overview">
+<div class="overview-copy">
+<span class="overview-kicker">A WORK IN PROGRESS</span>
+<p>A growing collection of what I’ve been learning, questioning, and making.</p>
+</div>
+<div class="overview-stats">
+<div class="overview-stat"><strong>10</strong><span>REFLECTIONS</span></div>
+<div class="overview-stat"><strong>10</strong><span>JOURNAL ENTRY</span></div>
+<div class="overview-stat"><strong>10</strong><span>READING NOTES</span></div>
+</div>
+</div>
+<div class="archive-content">
+<!-- 03. Reflections -->
+<section class="archive-section" id="reflections">
+<div class="section-heading"><span class="sec-tag">01 / COURSE NOTES</span><h2 class="heading">Reflections</h2><p class="section-intro">Weekly workshop reflections and critical responses to the ideas we encounter.</p></div>
+<div class="section-content"><div class="final-assignment-feature">
+<div class="final-assignment-heading">
+<span class="document-date">FINAL ASSIGNMENT · DATA VISUALISATION</span>
+<h3>Final Assignment: Exploring Music Chart Data with Tableau</h3>
+<p>This section brings together the Tableau workbook and the three visualisation screenshots from the final assignment. The charts compare music chart patterns across GB, Global and JP, using streams, rank and weeks on chart.</p>
+<p class="final-assignment-download"><a download="" href="assets/data/Book1.twb">↓ Download Book1.twb (Tableau workbook)</a></p>
+<p class="final-assignment-note">Note: The workbook’s data connection points to a local CSV file named <code>global+jp+en - All (1).csv</code>. If Tableau cannot find it when you open the workbook, reconnect the data source to your copy of that CSV.</p>
+</div>
+<div class="journal-gallery final-assignment-gallery">
+<figure class="journal-figure">
+<a href="assets/img/final-assignment-03-region-weeks.png" rel="noopener" target="_blank"><img alt="Tableau chart comparing weeks on chart across GB, Global and JP." loading="lazy" src="assets/img/final-assignment-03-region-weeks.png"/></a>
+<figcaption>Figure 03. Weeks on chart across the three regions.</figcaption>
+</figure>
+<figure class="journal-figure">
+<a href="assets/img/final-assignment-04-streams-by-rank.webp" rel="noopener" target="_blank"><img alt="Tableau line chart showing streams by rank for GB, Global and JP." loading="lazy" src="assets/img/final-assignment-04-streams-by-rank.webp"/></a>
+<figcaption>Figure 04. Streams by rank, with separate lines for GB, Global and JP.</figcaption>
+</figure>
+<figure class="journal-figure">
+<a href="assets/img/final-assignment-05-gb-scatter.webp" rel="noopener" target="_blank"><img alt="Tableau scatter plot of streams against weeks on chart for GB." loading="lazy" src="assets/img/final-assignment-05-gb-scatter.webp"/></a>
+<figcaption>Figure 05. Relationship between streams and weeks on chart in the GB view.</figcaption>
+</figure>
+</div>
+</div><div class="weekly-index-heading" id="weekly-archive"><h3>Weekly reflection archive · Weeks 1–10</h3><p>Open each week to read the full entry and its related materials.</p></div><div class="week-card-grid"><a class="week-card week-card-empty" href="week-01.html"><span class="week-card-kicker">WEEK 01</span><strong>Technological Determinism to Mutual Constitution</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-02.html"><span class="week-card-kicker">WEEK 02</span><strong>Platform Power and Everyday Resistance</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-03.html"><span class="week-card-kicker">WEEK 03</span><strong>Web Scraping</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-04.html"><span class="week-card-kicker">WEEK 04</span><strong>Data, Power and Classification</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-05.html"><span class="week-card-kicker">WEEK 05</span><strong>Data Visualisation</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-06.html"><span class="week-card-kicker">WEEK 06</span><strong>Algorithmic Identity</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-07.html"><span class="week-card-kicker">WEEK 07</span><strong>Classifying Friendship and Digital Selves</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-08.html"><span class="week-card-kicker">WEEK 08</span><strong>AI Detection and Academic Writing</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-09.html"><span class="week-card-kicker">WEEK 09</span><strong>Sensory Mapping and Digital Ecologies</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-10.html"><span class="week-card-kicker">WEEK 10</span><strong>Interactive Narrative and Sensors</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a></div></div>
+</section>
+<!-- 04. Journal -->
+<section class="archive-section" id="journal">
+<div class="section-heading"><span class="sec-tag">02 / PROCESS LOG</span><h2 class="heading">Journal</h2><p class="section-intro">A record of making, testing, redesigning, and learning by doing.</p></div>
+<div class="section-content"><div class="weekly-index-heading"><h3>Journal archive · Weeks 1–10</h3><p>Workshop process logs, practical experiments and making notes.</p></div><div class="week-card-grid"><a class="week-card week-card-empty" href="week-01.html"><span class="week-card-kicker">WEEK 01</span><strong>Technological Determinism to Mutual Constitution</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-02.html"><span class="week-card-kicker">WEEK 02</span><strong>Platform Power and Everyday Resistance</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-03.html"><span class="week-card-kicker">WEEK 03</span><strong>Web Scraping</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-04.html"><span class="week-card-kicker">WEEK 04</span><strong>Data, Power and Classification</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-05.html"><span class="week-card-kicker">WEEK 05</span><strong>Data Visualisation</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-06.html"><span class="week-card-kicker">WEEK 06</span><strong>Algorithmic Identity</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-07.html"><span class="week-card-kicker">WEEK 07</span><strong>Classifying Friendship and Digital Selves</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-08.html"><span class="week-card-kicker">WEEK 08</span><strong>AI Detection and Academic Writing</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-09.html"><span class="week-card-kicker">WEEK 09</span><strong>Sensory Mapping and Digital Ecologies</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-10.html"><span class="week-card-kicker">WEEK 10</span><strong>Interactive Narrative and Sensors</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a></div></div>
+</section>
+<!-- 05. Reading -->
+<section class="archive-section" id="reading">
+<div class="section-heading"><span class="sec-tag">03 / READING NOTES</span><h2 class="heading">Reading</h2><p class="section-intro">Ideas, arguments, and references from the texts that shape my thinking.</p></div>
+<div class="section-content"><div class="weekly-index-heading"><h3>Reading archive · Weeks 1–10</h3><p>Reading notes and references from Weeks 1–10.</p></div><div class="week-card-grid"><a class="week-card" href="week-01.html"><span class="week-card-kicker">WEEK 01</span><strong>Technological Determinism to Mutual Constitution</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-02.html"><span class="week-card-kicker">WEEK 02</span><strong>Platform Power and Everyday Resistance</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-03.html"><span class="week-card-kicker">WEEK 03</span><strong>Web Scraping</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-04.html"><span class="week-card-kicker">WEEK 04</span><strong>Data, Power and Classification</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-05.html"><span class="week-card-kicker">WEEK 05</span><strong>Data Visualisation</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-06.html"><span class="week-card-kicker">WEEK 06</span><strong>Algorithmic Identity</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-07.html"><span class="week-card-kicker">WEEK 07</span><strong>Classifying Friendship and Digital Selves</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-08.html"><span class="week-card-kicker">WEEK 08</span><strong>AI Detection and Academic Writing</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-09.html"><span class="week-card-kicker">WEEK 09</span><strong>Sensory Mapping and Digital Ecologies</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a><a class="week-card" href="week-10.html"><span class="week-card-kicker">WEEK 10</span><strong>Interactive Narrative and Sensors</strong><span class="week-card-link">OPEN WEEK PAGE ↗</span></a></div></div>
+</section>
+<!-- 06. About Me -->
+<section class="archive-section" id="talk-to-me">
+<div class="section-heading"><span class="sec-tag">ABOUT &amp; FEEDBACK</span><h2 class="heading">Talk to Me</h2><p class="section-intro">A little space for questions, thoughts, and feedback.</p></div>
+<div class="about-profile-line">
+<span>BASED IN LEEDS</span><i></i><span>DIGITAL MEDIA</span><i></i><span>ALWAYS LEARNING</span>
+</div>
+<div class="section-content inline-article-body">
+<p>
+          Hi! I'm Ke Shao (Coco), a digital media student learning to look at the online world a little more critically.
+          I'm interested in how websites, platforms, and algorithms influence what we see, what we think,
+          and how we connect with other people.
+        </p>
+<p>
+          This website is my little corner of the internet: part learning diary, part experiment,
+          and part collection of things I've discovered along the way.
+        </p>
+</div>
+<div aria-labelledby="teacher-feedback-title" class="teacher-feedback">
+<div class="feedback-copy">
+<span class="feedback-kicker">OPEN CHANNEL / 01</span>
+<h3 id="teacher-feedback-title">Leave a Message</h3>
+<p>If there’s anything you’d like to share about my website or learning journey, feel free to leave me a message. It could be a suggestion, a thought, or simply a hello. I’d love to hear from you!</p>
+</div>
+<!-- 换成你的 Formspree ID 或改成 mailto。 -->
+<form action="https://formspree.io/f/your-id" class="feedback-form" method="POST">
+<div class="form-field">
+<label for="feedback-name">Name</label>
+<input autocomplete="name" id="feedback-name" name="name" placeholder="Your name" required="" type="text"/>
+</div>
+<div class="form-field">
+<label for="feedback-email">Email</label>
+<input autocomplete="email" id="feedback-email" name="email" placeholder="you@example.com" required="" type="email"/>
+</div>
+<div class="form-field">
+<label for="feedback-message">Message</label>
+<textarea id="feedback-message" name="message" placeholder="Write a message, share a thought, or just say hello..." required="" rows="5"></textarea>
+</div>
+<button class="feedback-submit" type="submit">Submit feedback <span aria-hidden="true">↗</span></button>
+</form>
+</div>
+</section>
+</div>
+</main>
+<!-- 07. Footer -->
+<div class="archive-endnote">
+<span class="endnote-rule"></span>
+<span>END OF THIS PAGE — THE LEARNING CONTINUES</span>
+<span class="endnote-rule"></span>
+</div>
+<footer class="site-footer">
+<p class="footer-title">The Learning Archive</p>
+<p>A little digital study room, with a small golden tabby keeping me company.</p>
+<div class="social-links">
+<!-- Add your social media links here -->
+</div>
+<a class="back-to-top" href="#welcome">Back to Top ↑</a>
+</footer>
+<!-- Pixel cat widget: fixed lower-left companion.
+     The wrapper is intentionally NOT aria-hidden because its menu contains usable buttons. -->
+<div aria-label="Interactive pixel-art cat menu" id="pixel-cat-widget">
+<div aria-hidden="true" aria-label="Quick actions" class="cat-menu" id="cat-menu">
+<button class="cat-btn" id="btn-like" type="button">👍 <span>Like</span></button>
+<button class="cat-btn" id="btn-love" type="button">❤️ <span>Love</span></button>
+<button class="cat-btn" id="btn-msg" type="button">💬 <span>Message</span></button>
+<button class="cat-btn" id="btn-leave" type="button">👋 <span>Leave</span></button>
+</div>
+<div aria-controls="cat-menu" aria-expanded="false" aria-label="Open pixel cat menu" class="cat-character" id="cat-char" role="button" tabindex="0"><img src="assets/img/coco-pixel-cat.png" alt="Pixel-art illustration of a golden-brown tabby cat with green eyes, inspired by my cat" draggable="false"></div>
+</div>
+</div>
+<script>
+  (() => {
+    const catWidget = document.getElementById("pixel-cat-widget");
+    const catChar = document.getElementById("cat-char");
+    const catMenu = document.getElementById("cat-menu");
+    const btnMsg = document.getElementById("btn-msg");
+    const btnLike = document.getElementById("btn-like");
+    const btnLove = document.getElementById("btn-love");
+    const btnLeave = document.getElementById("btn-leave");
+
+    if (!catWidget || !catChar || !catMenu) return;
+
+    const setMenuOpen = (open) => {
+      catWidget.classList.toggle("active", open);
+      catChar.setAttribute("aria-expanded", String(open));
+      catMenu.setAttribute("aria-hidden", String(!open));
+    };
+
+    const toggleMenu = () => setMenuOpen(!catWidget.classList.contains("active"));
+
+    catChar.addEventListener("click", toggleMenu);
+    catChar.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleMenu();
+      }
+    });
+
+    btnMsg.addEventListener("click", () => {
+      const formSection = document.getElementById("talk-to-me");
+      if (formSection) {
+        formSection.scrollIntoView({
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+          block: "start"
+        });
+        window.setTimeout(() => {
+          const input = formSection.querySelector(
+            'input[type="text"], input[type="email"], textarea'
+          );
+          if (input) input.focus({ preventScroll: true });
+        }, window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650);
+      }
+      setMenuOpen(false);
+    });
+
+    btnLike.addEventListener("click", () => {
+      btnLike.innerHTML = "✅ <span>Liked!</span>";
+      btnLike.style.color = "#F59E0B";
+      window.setTimeout(() => setMenuOpen(false), 1000);
+    });
+
+    btnLove.addEventListener("click", () => {
+      btnLove.innerHTML = "💛 <span>Much appreciated!</span>";
+      btnLove.style.color = "#F59E0B";
+      const heart = document.createElement("span");
+      heart.className = "cat-heart-burst";
+      heart.setAttribute("aria-hidden", "true");
+      heart.textContent = "♥";
+      catChar.appendChild(heart);
+      window.setTimeout(() => heart.remove(), 1150);
+      window.setTimeout(() => setMenuOpen(false), 1200);
+    });
+
+    btnLeave.addEventListener("click", () => {
+      catWidget.hidden = true;
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    });
+  })();
+</script>
+</body>
+</html>
