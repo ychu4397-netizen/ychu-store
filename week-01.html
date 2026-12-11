@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Week 1 reading notes, workshop journal and reflection from The Learning Archive."><meta name="author" content="Ke Shao"><title>Week 01 | The Learning Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/index.css"><link rel="stylesheet" href="assets/css/weekly-content.css">
+<style>
+.weekly-panels{display:grid;gap:1.4rem}.weekly-panel{padding:clamp(1rem,2.5vw,2rem);background:#12121A;border:1px solid rgba(245,158,11,.2);border-radius:14px}
+.weekly-panel h2{color:#F59E0B;margin:0 0 1.1rem;font-family:'Space Grotesk',sans-serif}.weekly-panel h3{color:#F2ECD2;margin:1.4rem 0 .7rem}
+.weekly-panel p{line-height:1.8;color:#d4d4d8;max-width:82ch}.weekly-panel a{color:#F59E0B}
+.weekly-figure{margin:1.4rem 0 1.8rem}.weekly-figure img{display:block;max-width:100%;height:auto;border-radius:9px;border:1px solid rgba(255,255,255,.12)}
+.weekly-figure figcaption{font-size:.85rem;color:#a1a1aa;margin-top:.5rem}.weekly-references{border-top:1px solid rgba(245,158,11,.2);margin-top:1.6rem;padding-top:1rem}
+.weekly-references li{margin:.45rem 0;color:#b7b7c0;line-height:1.6}.weekly-downloads{padding:1rem;border:1px solid rgba(245,158,11,.3);border-radius:9px;margin:1rem 0}
+.weekly-missing{color:#85858f;font-size:.9rem}
+</style></head><body><nav class="weekly-nav"><a href="index.html#weekly-archive">← BACK TO THE LEARNING ARCHIVE</a></nav>
+<main class="weekly-main"><header class="weekly-hero"><div class="weekly-kicker">WEEK 01 · COURSE ARCHIVE</div><h1>Week 1: Learning Archive</h1><p style="color:var(--muted);margin:0">Reading notes · Workshop journal · Reflection</p></header>
+<div class="weekly-panels"><section class="weekly-panel"><h2>Reading</h2><p>This week’s readings focus on critiquing technological determinism and explaining how technology and society mutually shape one another (Baym, 2010; MacKenzie &amp; Wajcman, 1999). Looking at how digital tools work in practice, these texts reveal how platforms and institutions use AI to redistribute interests and power (LSE, 2025). Rather than being neutral, technologies emerge from unequal social structures and end up reinforcing them, which is a process Benjamin (2019) calls "engineered inequity”. We also cannot ignore the materiality of technology, which means digital media are physical artefacts embedded in everyday life, carrying the designs and priorities of their creators (Gillespie et al., 2014; Latour, 1990).</p><p>I agree that technology and society mutually shape one another. And I think digital platforms function less as neutral tools and more as amplifiers of existing inequality. Capital-driven technologies do not resolve social divides. Instead, they redistribute power and lock historical biases into code (LSE, 2025; Latour, 1990). For example, Benjamin (2019) uses the Beauty AI case to show that the algorithm picked mostly white winners. This result was not caused by programmers’ explicit malice. Rather, biased training datasets treated Eurocentric beauty standards as objective metrics.</p><p>The opaque black-box nature of proprietary algorithms makes this unfair process difficult to detect. Users cannot see commercial motives or skewed datasets behind platform interfaces. People are encouraged to accept algorithmic outputs as pure technical facts. In this way, systemic racism and platform manipulation are kept invisible.</p><p>In fact, such cases are all too common in our lives, yet it is precisely algorithms that solidify and reproduce them. When technologies expose human stereotypes, those incidents are often treated as isolated, magnified glitches, and it is good if they can be corrected in time. However, because algorithms are often controlled by platforms, this content may generate a great deal of discussion but may not necessarily be taken seriously. In today's consumer-driven digital economy,platforms actively leverage algorithms to amplify viral trends and profit from user attention.This is also why I find today’s technology so worrying. The enormous material demands behind AI mean that capital has a firm grip on these technologies, and it can use AI to plunder vast resources, while ordinary people have little chance of resisting.</p><div class="weekly-references"><h3>References</h3><ul><li>Baym, N. K. 2010. Personal Connections in the Digital Age. Cambridge: Polity.</li><li>Benjamin, R. 2019. Race After Technology: Abolitionist Tools for the New Jim Code. Cambridge: Polity Press.</li><li>Gillespie, T., Boczkowski, P. J. and Foot, K. A. (eds.) 2014. Media Technologies: Essays on Communication, Materiality and Society. Cambridge: MIT Press.</li><li>Latour, B. 1990. Technology is society made durable. The Sociological Review, 38(1), pp. 103-131.</li><li>LSE. 2025. Is AI really taking over our jobs? The future of work explained. [Online]. [Accessed 8 December 2026]. Available from: https://www.youtube.com/watch?v=QqfunA6aSS4</li><li>MacKenzie, D. and Wajcman, J. (eds.) 1999. The Social Shaping of Technology. 2nd ed. Buckingham: Open University Press.</li></ul></div></section></div><p class="weekly-missing">Content is presented from the supplied weekly learning document. Sections without an entry in that document are left unfilled.</p></main><!-- Pixel cat companion -->
+<div aria-label="Interactive pixel-art cat menu" id="pixel-cat-widget">
+  <div aria-hidden="true" aria-label="Quick actions" class="cat-menu" id="cat-menu">
+    <button class="cat-btn" id="btn-like" type="button">👍 <span>Like</span></button>
+    <button class="cat-btn" id="btn-love" type="button">❤️ <span>Love</span></button>
+    <button class="cat-btn" id="btn-msg" type="button">💬 <span>Message</span></button>
+    <button class="cat-btn" id="btn-leave" type="button">👋 <span>Leave</span></button>
+  </div>
+  <div aria-controls="cat-menu" aria-expanded="false" aria-label="Open pixel cat menu" class="cat-character" id="cat-char" role="button" tabindex="0">
+    <img src="assets/img/coco-pixel-cat.png" alt="Pixel-art illustration of a golden-brown tabby cat with green eyes, inspired by my cat" draggable="false">
+  </div>
+</div>
+<script>
+  (() => {
+    const catWidget = document.getElementById("pixel-cat-widget");
+    const catChar = document.getElementById("cat-char");
+    const catMenu = document.getElementById("cat-menu");
+    const btnMsg = document.getElementById("btn-msg");
+    const btnLike = document.getElementById("btn-like");
+    const btnLove = document.getElementById("btn-love");
+    const btnLeave = document.getElementById("btn-leave");
+
+    if (!catWidget || !catChar || !catMenu) return;
+
+    const setMenuOpen = (open) => {
+      catWidget.classList.toggle("active", open);
+      catChar.setAttribute("aria-expanded", String(open));
+      catMenu.setAttribute("aria-hidden", String(!open));
+    };
+
+    const toggleMenu = () => setMenuOpen(!catWidget.classList.contains("active"));
+
+    catChar.addEventListener("click", toggleMenu);
+    catChar.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleMenu();
+      }
+    });
+
+    btnMsg.addEventListener("click", () => {
+      const formSection = document.getElementById("talk-to-me");
+      if (formSection) {
+        formSection.scrollIntoView({
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+          block: "start"
+        });
+        window.setTimeout(() => {
+          const input = formSection.querySelector(
+            'input[type="text"], input[type="email"], textarea'
+          );
+          if (input) input.focus({ preventScroll: true });
+        }, window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650);
+      }
+      setMenuOpen(false);
+    });
+
+    btnLike.addEventListener("click", () => {
+      btnLike.innerHTML = "✅ <span>Liked!</span>";
+      btnLike.style.color = "#F59E0B";
+      window.setTimeout(() => setMenuOpen(false), 1000);
+    });
+
+    btnLove.addEventListener("click", () => {
+      btnLove.innerHTML = "💛 <span>Much appreciated!</span>";
+      btnLove.style.color = "#F59E0B";
+      const heart = document.createElement("span");
+      heart.className = "cat-heart-burst";
+      heart.setAttribute("aria-hidden", "true");
+      heart.textContent = "♥";
+      catChar.appendChild(heart);
+      window.setTimeout(() => heart.remove(), 1150);
+      window.setTimeout(() => setMenuOpen(false), 1200);
+    });
+
+    btnLeave.addEventListener("click", () => {
+      catWidget.hidden = true;
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    });
+  })();
+</script></body></html>
