@@ -1,0 +1,27 @@
+
+:root{--bg:#0A0A0F;--panel:#12121A;--card:#1A1A24;--text:#FAFAFA;--muted:#A1A1AA;--accent:#F59E0B;--border:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:18px/1.8 Inter,Arial,sans-serif}
+a{color:var(--accent)}.weekly-nav{padding:22px clamp(20px,5vw,64px);border-bottom:1px solid var(--border);background:rgba(10,10,15,.9)}
+.weekly-nav a{text-decoration:none;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.04em}
+.weekly-main{max-width:900px;margin:58px auto 100px;padding:0 24px}
+.weekly-kicker{font:12px 'JetBrains Mono',monospace;color:var(--accent);letter-spacing:.1em;text-transform:uppercase}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.2}
+h1{font-size:clamp(2rem,5vw,3.3rem);margin:14px 0 26px}
+h2{font-size:1.6rem;color:var(--accent);margin:48px 0 18px}
+h3{font-size:1.2rem;color:var(--accent);margin:32px 0 12px}
+.weekly-content p{margin:0 0 1.35em}
+.weekly-content a{overflow-wrap:anywhere}
+.weekly-hero{padding-bottom:25px;border-bottom:1px solid var(--accent);margin-bottom:34px}
+.journal-gallery{display:grid;grid-template-columns:1fr;gap:22px;margin:30px 0}
+.journal-gallery.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+.journal-figure{margin:0;background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.journal-figure img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:#111}
+.journal-figure figcaption{padding:12px 15px;color:var(--muted);font-size:14px;line-height:1.55}
+.references-box,.download-list,.privacy-note{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin:40px 0}
+.references-box h2,.download-list h3{margin:0 0 14px;font-size:1.15rem}
+.references-box li,.download-list li{margin:0 0 10px;font-size:15px;line-height:1.6}
+.download-list ul,.references-box ul{padding-left:20px;margin:0}
+.privacy-note{color:var(--muted);font-size:15px}
+.weekly-footer{border-top:1px solid var(--border);padding:24px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:650px){body{font-size:16px}.weekly-main{margin:36px auto 70px;padding:0 18px}.journal-gallery.two-col{grid-template-columns:1fr}.weekly-nav{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
