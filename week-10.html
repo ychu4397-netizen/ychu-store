@@ -133,6 +133,38 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
 
+    /* 补齐的 Twine 图片卡片样式 */
+    .fig-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent-orange);
+      border-radius: 6px;
+      padding: 20px;
+      margin: 32px 0;
+    }
+
+    .fig-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+      margin-bottom: 14px;
+      background: #fff;
+    }
+
+    .fig-caption {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .fig-label {
+      color: var(--accent-orange);
+      font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      margin-right: 6px;
+    }
+
     footer {
       margin-top: 64px;
       padding-top: 24px;
@@ -184,6 +216,15 @@
           https://youyou127.github.io/youyou-s-fantastic-website/Week10_The_Wishing_Room_Expanded.html
         </span>
       </div>
+
+      <!-- 移入 main 容器内的 Twine 结构图卡片 -->
+      <div class="fig-card">
+        <img src="assets/img/101.jpg" alt="Twine branching narrative map for The Room Wakes" />
+        <div class="fig-caption">
+          <span class="fig-label">// WEEK 10 · TWINE STRUCTURE</span>
+          Branching interactive narrative map in Twine showing the starting passage (<em>The Room Wakes</em>) splitting into visitor and cat story paths, with embedded room photography.
+        </div>
+      </div>
     </main>
 
     <footer>
@@ -191,11 +232,5 @@
       <a href="evidence.html">Evidence &amp; Data Visualization →</a>
     </footer>
   </div>
-  <div class="fig-card">
-  <img src="assets/img/101.jpg" alt="Twine branching narrative map for The Room Wakes" />
-  <div class="fig-caption">
-    <span class="fig-label">WEEK 10 · TWINE</span> Branching interactive narrative structure in Twine showing the starting passage (<em>The Room Wakes</em>) splitting into visitor and cat story paths, with embedded base64 room photography.
-  </div>
-</div>
 </body>
 </html>
