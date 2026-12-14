@@ -286,89 +286,333 @@
         </div>
       </section>
 
-      <!-- 02 / Spotify 数据操作与论文可视化完整分析 -->
-      <section id="sec-spotify" class="content-section">
-        <span class="section-tag">02 / Spotify Data Preparation &amp; Tableau Visualisation</span>
-        <h2>Dataset Construction, Cleaning Logs &amp; Visual Findings</h2>
+    
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Cross-Country Streaming Analysis — Archive</title>
+  <style>
+    :root {
+      --bg-primary: #0b0b0c;
+      --bg-secondary: #141416;
+      --bg-card: #1a1a1d;
+      --accent-orange: #ff7a00;
+      --accent-orange-dim: rgba(255, 122, 0, 0.14);
+      --text-main: #eaeaea;
+      --text-muted: #9e9ea4;
+      --border-subtle: #2a2a2e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.8;
+      font-size: 16px;
+      padding: 48px 20px 96px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    /* Top Navigation / Breadcrumb */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 20px;
+      margin-bottom: 40px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .top-bar a {
+      color: var(--accent-orange);
+      text-decoration: none;
+      font-weight: 500;
+      transition: opacity 0.2s ease;
+    }
+
+    .top-bar a:hover {
+      opacity: 0.8;
+    }
+
+    .meta-tag {
+      display: inline-block;
+      background: var(--accent-orange-dim);
+      color: var(--accent-orange);
+      border: 1px solid rgba(255, 122, 0, 0.35);
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #ffffff;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle-meta {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 36px;
+    }
+
+    /* Flowing Narrative Paragraphs (No Subheadings) */
+    .article-body p {
+      margin-bottom: 22px;
+      color: var(--text-main);
+    }
+
+    .article-body code {
+      background-color: var(--bg-card);
+      color: var(--accent-orange);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* Image Figures */
+    figure {
+      margin: 32px 0 38px;
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent-orange);
+      border-radius: 6px;
+      padding: 14px;
+      transition: border-color 0.2s ease;
+    }
+
+    figure:hover {
+      border-color: var(--accent-orange);
+    }
+
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+      background-color: #ffffff;
+    }
+
+    /* Narrow portrait screenshot container for 2-=love.png */
+    figure.narrow-shot img {
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    /* Side-by-Side Image Grid */
+    .image-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    @media (max-width: 640px) {
+      .image-pair {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    figcaption {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    figcaption span.fig-label {
+      color: var(--accent-orange);
+      font-weight: 600;
+      margin-right: 6px;
+    }
+
+    /* Post-submission Callout Box */
+    .post-note {
+      background-color: var(--bg-secondary);
+      border: 1px dashed var(--accent-orange);
+      border-radius: 6px;
+      padding: 22px 24px;
+      margin: 36px 0;
+    }
+
+    .post-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .note-badge {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--accent-orange);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <a href="index.html">← Back to Archive</a>
+      <span>Data Visualization &amp; Streaming Culture</span>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="meta-tag">TABLEAU // SPOTIFY CHARTS // CROSS-MARKET</div>
+      <h1>Mapping Streaming Dominance Across the UK, Japan, and Global Charts</h1>
+      <div class="subtitle-meta">Dataset: Week ending 3 December 2026 (downloaded 11 December 2026) · 600 Rows</div>
+    </header>
+
+    <!-- Main Flowing Narrative (No Subheadings, Short Conversational Paragraphs) -->
+    <main class="article-body">
+      <p>
+        To build a structured cross-country comparison for my final paper, I downloaded three weekly Top 200 chart CSV files directly from Spotify Charts—covering the UK, Japan, and Global markets for the week ending 3 December 2026. I merged them into a single 600-row dataset (<code>global+jp+en - All.csv</code>) and manually added a <code>Region</code> column to label and separate the data from these three places. Working with Spotify’s built-in categories felt super easy at first, though I quickly realized that’s purely because the platform has already pre-sorted everything for us. When preparing and importing the CSV files, I also ran into a <code>#NAME?</code> error row in the artist name column—caused by the Japanese group <code>=LOVE</code> starting with an equals sign and accidentally triggering a spreadsheet formula error—which was a great reminder that data tools aren't completely neutral and can affect our final results.
+      </p>
+
+      <!-- Data Collection & #NAME? Error Row -->
+      <figure>
+        <div class="image-pair">
+          <img src="assets/1-collect-data.jpg" alt="Merged 600-row dataset with manually added Region column" />
+          <img src="assets/2-=love.png" alt="#NAME? formula error caused by artist name =LOVE" />
+        </div>
+        <figcaption>
+          <span class="fig-label">DATA PREP</span> Merged 600-row dataset with the manual <code>Region</code> column (left), and a <code>#NAME?</code> parsing error triggered by the Japanese artist name <code>=LOVE</code> (right).
+        </figcaption>
+      </figure>
+
+      <p>
+        Once the data was inside Tableau, I started by comparing the top charting artists across these different markets, looking at how many songs they had on the chart alongside their total streams. I used regional filters and color-coded everything by <code>Region</code> so the differences would stand out right away. Looking at these charts, the first big takeaway for my paper became really clear: "global" pop doesn't mean everyone listens to the exact same thing. The UK and Global charts overlap heavily, both dominated by the same Western stars like Olivia Rodrigo, Ariana Grande, and Arctic Monkeys. Japan, on the other hand, is a completely different world—it’s almost entirely dominated by local bands and solo acts like <em>back number</em> and <em>Mrs. GREEN APPLE</em>, who often have over ten or twenty songs charting at the same time.
+      </p>
+
+      <!-- Top Artists Comparison (UK vs JP) -->
+      <figure>
+        <div class="image-pair">
+          <img src="assets/s1.png" alt="UK Top Artists in Tableau" />
+          <img src="assets/s2.png" alt="Japan Top Artists in Tableau" />
+        </div>
+        <figcaption>
+          <span class="fig-label">FIG 01</span> Top charting artists and stream concentration in the UK (left) versus Japan (right).
+        </figcaption>
+      </figure>
+
+      <p>
+        Next, I wanted to see how streaming numbers drop from Rank 1 down to Rank 200, so I plotted chart rank against total streams. The Global chart (in orange) starts way higher than the single-country markets and drops sharply within the top 20 before flattening out into a long tail. Both the UK (blue) and Japan (red) follow that same steep drop-off, showing just how concentrated listener attention is at the very top of the charts. Interestingly, the Japanese line also has a weird little spike right near Rank 198, which stood out as a fun data anomaly during my analysis.
+      </p>
+
+      <!-- Streams by Rank (assets/04.jpg) -->
+      <figure>
+        <img src="assets/04.jpg" alt="Stream drop-off by chart rank across Global, UK, and Japan" />
+        <figcaption>
+          <span class="fig-label">FIG 02</span> Stream decay from Rank 1 to Rank 200 across Global (orange), UK (blue), and Japan (red).
+        </figcaption>
+      </figure>
+
+      <p>
+        I also looked into how long songs actually survive on the charts by comparing their "weeks on chart" with their weekly streams, especially focusing on the UK market. In the UK scatter plot, most tracks are clustered in the bottom-left corner with relatively short chart runs and moderate streams. A few big viral hits shoot up to 3M or 4M streams within their first 100 weeks, while the classic evergreen tracks on the far right—some staying on the chart for 300 to over 500 weeks—actually maintain steady, lower weekly streams.
+      </p>
+
+      <!-- GB Scatter (assets/05.png) -->
+      <figure>
+        <img src="assets/05.png" alt="UK scatter plot of weeks on chart versus weekly streams" />
+        <figcaption>
+          <span class="fig-label">FIG 03</span> Weeks on chart versus weekly streams in the UK (<code>Region: GB</code>).
+        </figcaption>
+      </figure>
+
+      <p>
+        Beyond those three main figures that went into my final essay, I also did a bit of extra exploring in Tableau. For instance, I made a distribution chart comparing weeks on chart across all three regions, which confirmed that songs tend to stick around much longer in Japan than in the fast-moving UK market. I also pulled up unfiltered full lists of top artists just to see the bigger picture beyond the top ten.
+      </p>
+
+      <!-- Extra Exploration: Weeks on chart by region (assets/03-box.jpg) -->
+      <figure>
+        <img src="assets/03-box.jpg" alt="Weeks on chart distribution across GB, Global, and JP" />
+        <figcaption>
+          <span class="fig-label">EXPLORATION</span> Distribution of weeks on chart across GB, Global, and JP (<code>Sheet 1</code>).
+        </figcaption>
+      </figure>
+
+      <p>
+        Finally, I put everything together into an interactive dashboard with a <code>Region</code> filter on the top right so I could click through and compare the markets dynamically. Even though it was super helpful for exploring the data on my screen, I decided not to include the full dashboard in my actual paper. Cramming four different charts into one static image made the text and labels way too small to read properly, and some of the extra views overlapped with the points I was already making—so keeping just the three standalone figures worked much better for the final essay.
+      </p>
+
+      <!-- Full Dashboard Screenshot -->
+      <figure>
+        <img src="assets/dashboard.jpg" alt="Interactive Tableau Dashboard combining all four views" />
+        <figcaption>
+          <span class="fig-label">DASHBOARD</span> Interactive multi-view workspace with dynamic <code>Region</code> filtering (excluded from the final static essay).
+        </figcaption>
+      </figure>
+
+      <!-- Post-submission Dashboard Walkthrough -->
+      <div class="post-note">
+        <div class="note-badge">// POST-SUBMISSION NOTE · ADDED 14 DECEMBER 2026 · DATA: WEEK ENDING 3 DECEMBER 2026</div>
         <p>
-          To build a structured cross-national comparison for the final essay, I downloaded three weekly Top 200 CSV files (United Kingdom, Japan, and Global, for the chart week ending 3 December 2026) directly from Spotify Charts and merged them into a single <strong>600-row dataset</strong> with a manually added <code>Region</code> column. (In line with Spotify's Terms of Use on redistributing raw platform chart files, only the processed Tableau workbook and process screenshots are hosted here.)
+          Looking closer at what the dashboard actually shows once you start clicking around, each of the four views tells a pretty distinct story. In the top artists view, the contrast between markets stands out right away: while the UK chart spreads its top spots across multiple Western artists—with names like sombr and Olivia Rodrigo having six charting tracks in the full dataset, alongside acts like Arctic Monkeys and Ariana Grande—the Japanese chart has <em>back number</em> alone holding 22 tracks. That might mean listeners in Japan tend to spread their plays across a single artist's wider catalog, though a single week of data obviously can't prove that on its own.
         </p>
-
-        <div>
-          <a href="assets/data/Book1.twb" class="btn" download>↓ Download Tableau Workbook (Book1.twb)</a>
-          <a href="assets/data/regional-nz-weekly-2025-10-23.xlsx" class="btn btn-outline" download>↓ Week 5 In-Class NZ Dataset (.xlsx)</a>
-        </div>
-
-        <h3>Step 1: Spreadsheet Preparation &amp; Formula Glitch (<code>=LOVE</code>)</h3>
         <p>
-          When opening the raw CSV files in Google Sheets/Excel to check column alignment and add the <code>Region</code> identifier before importing into Tableau, the Japanese idol group name <code>=LOVE</code> triggered a spreadsheet formula error because of its leading equals sign. This highlighted how software tools actively intervene in cultural text strings even before visual plotting begins.
+          Moving down to the weeks-on-chart comparison, Japan’s median streak sits at roughly 100 weeks, which is way higher than both the UK and Global charts at around 40 weeks. This points to a much slower chart turnover in Japan, probably because older tracks keep getting replayed instead of getting pushed out by new releases every week.
         </p>
-
-        <div class="fig-card">
-          <img src="assets/img/2-=love.png" alt="Spreadsheet formula error triggered by =LOVE" />
-          <div class="fig-caption"><strong>Data Preparation Log:</strong> Leading equals sign in <code>=LOVE</code> triggering a formula parse error during initial spreadsheet inspection prior to Tableau import.</div>
-        </div>
-
-        <h3>Step 2: Visual Exploration &amp; Analytical Findings (Figures 1–3)</h3>
         <p>
-          Across the three visualisations generated in Tableau Public, switching chart types revealed how visual encoding choices shape what appears as "normal" chart longevity versus "anomalous" listener behaviour:
+          Over on the UK scatter plot comparing weeks on chart against weekly streams, it turns out that staying on the chart longer doesn't actually bring in more streams. All the highest-streamed tracks have been on the chart for under 100 weeks, whereas most of the ultra-long-running songs sit steadily around 500,000 to 1 million streams. It looks like some songs act as steady background favorites over time, while newer hits draw massive, short bursts of attention.
         </p>
+        <p>
+          Finally, the rank-versus-streams curve shows that streams drop off sharply right after the top few spots before flattening out into a long tail. Listener attention is heavily concentrated on just a handful of songs at the very top. Algorithmic recommendations and major playlists probably play a big role in driving that concentration, even though this dataset alone can't directly test it.
+        </p>
+      </div>
 
-        <!-- Figure 1 -->
-        <div class="fig-card">
-          <img src="assets/img/03-box.png" alt="Figure 1 Box Plot of Weeks on Chart by Region" />
-          <div class="fig-caption">
-            <strong>Essay Figure 1 (Website Archive Fig. 03) — Box Plot of Weeks on Chart by Region:</strong>
-            Comparing chart tenure across the UK (GB), Global, and Japan (JP) highlights stark structural differences in chart turnover. While the UK Top 200 is heavily compressed near the bottom (low median tenure driven by rapid weekly turnover, alongside rare long-running outliers), Japan exhibits a noticeably higher median and wider interquartile spread, reflecting sustained catalogue and domestic fan-driven longevity.
-          </div>
-        </div>
+      <!-- Critical Reflection -->
+      <p>
+        Looking back at the Dashboard itself, the reason I grouped those specific four sheets together was to build a complete picture from different angles: who dominates the charts at the top, how long songs survive, whether longevity actually equals higher weekly streams, and how fast listener attention drops down the list. The interactive linking between them was honestly the coolest part of using Tableau—clicking on a specific region in the top-right filter, or even selecting a single artist, instantly updates all four charts at once so you can see how a specific market behaves as a whole ecosystem.
+      </p>
 
-        <!-- Figure 2 -->
-        <div class="fig-card">
-          <img src="assets/img/final-assignment-04-streams-by-rank.webp" alt="Figure 2 Line Chart of Streams by Rank" />
-          <div class="fig-caption">
-            <strong>Essay Figure 2 (Website Archive Fig. 04) — Weekly Streams by Chart Rank (1–200):</strong>
-            Plotting rank against weekly streams exposes extreme winner-take-all concentration at the very top of the chart followed by a steep power-law drop-off into a flat long tail. It also shows how absolute scale compresses regional curves (Global reaches ~45M streams at Rank 1, whereas GB peaks around ~4.4M and JP around ~3.4M), making lower-tier fluctuations in national markets appear visually flat on a shared linear axis. (Note: the small upward bump near Rank 198 on the JP line stems from duplicate-rank rows in the merged export where Tableau's <code>SUM(Streams)</code> aggregated two entries at that rank.)
-          </div>
-        </div>
+      <p>
+        Critically reflecting on this whole method, I think the biggest win was choosing those three specific regions—the UK, Japan, and Global—because the cross-cultural contrast worked so well and immediately proved that global streaming isn't totally homogenized. However, the timeframe was definitely a weak spot. Grabbing just a single weekly snapshot meant the data was heavily skewed by seasonal holiday listening, with classic Christmas tracks and artists like Michael Bublé, Band Aid, and Andy Williams suddenly flooding the UK and Global charts. A multi-week or year-round dataset would have given a much fairer picture of everyday listening habits.
+      </p>
 
-        <!-- Figure 3 -->
-        <div class="fig-card">
-          <img src="assets/img/final-assignment-05-gb-scatter.webp" alt="Figure 3 Scatter Plot of Weeks on Chart vs Streams in UK" />
-          <div class="fig-caption">
-            <strong>Essay Figure 3 (Website Archive Fig. 05) — Weeks on Chart vs. Weekly Streams (UK Top 200):</strong>
-            Mapping consecutive weeks against weekly streams reveals an L-shaped decoupling between chart longevity and immediate streaming volume. High-stream tracks cluster on the far left with very short consecutive streaks (driven by newly charting hits and seasonal re-entries whose streak counters reset), whereas long-running catalogue tracks along the bottom-right maintain modest weekly streams over hundreds of consecutive weeks. Furthermore, because Spotify resets consecutive week counters whenever a track drops out of the Top 200, multi-year seasonal classics appear artificially "new" on the horizontal axis.
-          </div>
-        </div>
+      <p>
+        More importantly, doing this project made me realize that data visualization is really great for presenting conclusions, rather than showing the messy process behind them. Because I was working with pre-filtered, pre-ranked data directly from Spotify Charts, the charts could only visualize the surface-level results that the platform had already packaged for us. Tableau can clearly show <em>what</em> is happening—like Japan holding onto songs longer while the UK churns through hits faster—but it can't explain <em>why</em> listeners behave that way or how the recommendation algorithm actually nudges them. To really unpack those cultural habits and platform mechanics, quantitative charts aren't enough on their own; you still need qualitative research to dig into the human stories and processes behind the numbers.
+      </p>
+    </main>
 
-        <h3>Figure Numbering Concordance (Essay PDF vs. Website Archive)</h3>
-        <table>
-          <thead>
-            <tr>
-              <th>Essay PDF Figure Number</th>
-              <th>Website Archive Filename / Label</th>
-              <th>Tableau Visualisation Type</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Figure 1</strong> (Section 4)</td>
-              <td>Figure 03 (<code>03-box.png</code>)</td>
-              <td>Regional Box Plot (Weeks on Chart across GB, Global, JP)</td>
-            </tr>
-            <tr>
-              <td><strong>Figure 2</strong> (Section 4)</td>
-              <td>Figure 04 (<code>final-assignment-04-streams-by-rank.webp</code>)</td>
-              <td>Multi-Region Line Chart (Rank 1–200 vs. Weekly Streams)</td>
-            </tr>
-            <tr>
-              <td><strong>Figure 3</strong> (Section 4)</td>
-              <td>Figure 05 (<code>final-assignment-05-gb-scatter.webp</code>)</td>
-              <td>Scatter Plot (Consecutive Weeks on Chart vs. Streams, UK)</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
+    <footer>
+      <span>Personal Research Archive · Leeds, UK</span>
+      <span>Built with HTML &amp; CSS</span>
+    </footer>
+  </div>
+</body>
+</html>
 
       <!-- 03 / AI 使用透明说明 -->
       <section id="sec-ai" class="content-section">
