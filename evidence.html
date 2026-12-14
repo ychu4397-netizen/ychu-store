@@ -1,116 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Critical Reflection Evidence | The Learning Archive</title>
-<meta name="description" content="Evidence archive for the COMM5780M critical reflection, focusing on Week 5 Spotify chart visualisation and supporting workshop materials.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--bg:#0d0d0d;--panel:#151515;--panel2:#1b1b1b;--accent:#ff6b00;--text:#f3f3f3;--muted:#aaa}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:35px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.8 Inter,system-ui,sans-serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}img{max-width:100%;display:block}
-.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1440px;margin:auto;min-height:100vh}
-.sidebar{position:sticky;top:0;height:100vh;padding:2.2rem 1.5rem;border-right:1px solid #292929;background:#101010}
-.brand{font:600 1.15rem "Space Grotesk";color:#f4f4f4}.brand span{color:var(--accent)}
-.side-kicker,.eyebrow{font:500 .7rem "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--accent)}
-.sidebar nav{display:grid;gap:.55rem;margin-top:3rem}.sidebar nav a{padding:.45rem .6rem;border-left:2px solid #333;color:#bdbdbd;font-size:.9rem}.sidebar nav a:hover{border-color:var(--accent);color:#fff}
-.back-link{display:inline-block;margin-top:3rem;font-size:.85rem}
-main{width:min(100%,1050px);padding:3.5rem clamp(1.3rem,5vw,5rem) 5rem}
-h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.25}h1{font-size:clamp(2rem,4vw,3.3rem);margin:.65rem 0 1rem}h2{font-size:1.75rem;margin:0 0 .8rem}h3{font-size:1.15rem;margin:1.5rem 0 .5rem;color:#f2d4bd}
-.lead{max-width:72ch;color:#c4c4c4;font-size:1.05rem}.section{padding:2.4rem 0;border-top:1px solid #292929}.section-number{color:var(--accent);font:500 .72rem "JetBrains Mono",monospace}
-.panel{padding:1.2rem 1.35rem;margin:1.2rem 0;background:var(--panel);border:1px solid #303030;border-left:3px solid var(--accent);border-radius:6px}
-.note{color:#aaa;font-size:.9rem}.evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.2rem 0}
-figure{margin:0;padding:.75rem;background:#151515;border:1px solid #303030;border-radius:6px}figure img{width:100%;height:auto;border-radius:3px}figcaption{padding:.65rem .15rem .1rem;color:#aaa;font-size:.82rem;line-height:1.55}
-.file-list{display:grid;gap:.7rem;margin:1rem 0}.file-link{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 1rem;background:#171717;border:1px solid #333;border-radius:5px}.file-link strong{color:#f2f2f2}.tag{color:var(--accent);font: .7rem "JetBrains Mono",monospace}
-.timeline{display:grid;gap:1rem}.timeline-item{padding-left:1rem;border-left:2px solid #444}.timeline-item strong{color:#f2d4bd}
-footer{padding-top:2rem;border-top:1px solid #292929;color:#888;font-size:.8rem}
-@media(max-width:800px){.layout{display:block}.sidebar{position:relative;height:auto;padding:1.2rem 1.3rem;border-right:0;border-bottom:1px solid #292929}.sidebar nav{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1rem}.sidebar nav a{font-size:.78rem}.back-link{margin-top:1rem}main{padding:2rem 1.25rem 4rem}.evidence-grid{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Critical Reflection Evidence — The Learning Archive</title>
+  <style>
+    :root {
+      --bg-dark: #0d0d0d;
+      --bg-card: #151515;
+      --bg-sub: #101010;
+      --border-color: #2a2a2a;
+      --accent-orange: #ff6b00;
+      --accent-soft: rgba(255, 107, 0, 0.12);
+      --text-main: #f0f0f0;
+      --text-muted: #9e9e9e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.75;
+    }
+
+    .top-bar {
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111;
+    }
+    .top-bar a {
+      color: var(--accent-orange);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .hub-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 2.5rem;
+      padding: 2.5rem 2rem;
+    }
+
+    /* 左侧固定目录栏 */
+    .sidebar {
+      position: sticky;
+      top: 2rem;
+      align-self: start;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.4rem 1.1rem;
+    }
+    .sidebar-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .nav-list { list-style: none; }
+    .nav-list li { margin-bottom: 0.45rem; }
+    .nav-link {
+      display: block;
+      padding: 0.55rem 0.75rem;
+      border-radius: 6px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.88rem;
+      border-left: 3px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .nav-link:hover {
+      color: var(--text-main);
+      background: rgba(255, 107, 0, 0.08);
+    }
+    .nav-link.active {
+      color: var(--accent-orange);
+      background: var(--accent-soft);
+      border-left-color: var(--accent-orange);
+      font-weight: 600;
+    }
+
+    /* 右侧内容卡片 */
+    .content-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      scroll-margin-top: 2rem;
+    }
+    .section-tag {
+      color: var(--accent-orange);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: 1.45rem;
+      margin: 0.3rem 0 1rem;
+      color: #fff;
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin: 1.4rem 0 0.6rem;
+      color: #ffb074;
+    }
+    p { margin-bottom: 1rem; color: #dcdcdc; }
+    ul { margin-left: 1.25rem; color: #dcdcdc; margin-bottom: 1rem; }
+    li { margin-bottom: 0.6rem; }
+
+    .callout-box {
+      background: rgba(255, 107, 0, 0.07);
+      border-left: 3px solid var(--accent-orange);
+      padding: 1rem 1.25rem;
+      margin: 1.2rem 0;
+      border-radius: 0 6px 6px 0;
+    }
+
+    blockquote {
+      background: #101010;
+      border-left: 3px solid #555;
+      padding: 0.9rem 1.2rem;
+      margin: 1rem 0;
+      color: #bdbdbd;
+      font-style: italic;
+      font-size: 0.94rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 0.4rem 0.6rem 0.4rem 0;
+      padding: 0.6rem 1.1rem;
+      background: var(--accent-orange);
+      color: #0d0d0d;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--accent-orange);
+      border: 1px solid var(--accent-orange);
+    }
+    .btn-outline:hover {
+      background: var(--accent-soft);
+    }
+
+    .fig-card {
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 1.1rem;
+      margin: 1.2rem 0;
+      background: var(--bg-sub);
+    }
+    .fig-card img {
+      width: 100%;
+      border-radius: 4px;
+      display: block;
+      margin-bottom: 0.8rem;
+    }
+    .fig-caption {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .fig-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.2rem 0;
+      font-size: 0.88rem;
+    }
+    th, td {
+      border: 1px solid var(--border-color);
+      padding: 0.65rem 0.85rem;
+      text-align: left;
+    }
+    th {
+      background: #1d1d1d;
+      color: var(--accent-orange);
+    }
+
+    @media (max-width: 860px) {
+      .hub-container { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
+      .fig-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
-<div class="layout">
-<aside class="sidebar">
-  <div class="side-kicker">COMM5780M / EVIDENCE FILE</div>
-  <a class="brand" href="index.html">The Learning <span>Archive</span></a>
-  <nav aria-label="Evidence sections">
-    <a href="#scope">01 · Methodological Scope</a>
-    <a href="#week5">02 · Week 5 Core Evidence</a>
-    <a href="#other-weeks">03 · Earlier &amp; Later Workshops</a>
-    <a href="#ai-use">04 · AI Use &amp; Guidance</a>
-  </nav>
-  <a class="back-link" href="index.html">← Back to the archive</a>
-</aside>
-<main>
-  <header>
-    <div class="eyebrow">FINAL CRITICAL REFLECTION · WEEK 5 METHOD</div>
-    <h1>Spotify Chart Visualisation &amp; Data Archive</h1>
-    <p class="lead">This page gathers the practical evidence behind my critical reflection. Week 5 is the central focus: exploring Spotify chart data through Tableau, considering how data preparation and visual choices shape what can be seen. Other workshop materials are included as supporting context rather than presented as the main method.</p>
+
+  <header class="top-bar">
+    <a href="index.html">← Back to Main Archive</a>
+    <span style="color: #888; font-size: 0.85rem;">COMM5780M · Critical Reflection Evidence &amp; Method Logs</span>
   </header>
 
-  <section class="section" id="scope">
-    <div class="section-number">01 / METHOD</div>
-    <h2>Methodological Scope</h2>
-    <p>The main focus of this reflection is the Week 5 exploratory data visualisation work using Spotify Top 200 chart data in Tableau. The charts were used to explore patterns across regional chart datasets, including streams, rank and weeks on chart. This is an exploratory exercise: the visualisations help identify patterns and questions, but they do not by themselves establish why those patterns occurred.</p>
-    <div class="panel"><strong>How the workshops connect.</strong><p>Weeks 3–4 (BBC iPlayer scraping and filtering public Reddit discussions from r/UniUK) represent earlier data-collection and selection stages. They support a broader reflection on how data becomes available for analysis, but they are not the core dataset or method for the Week 5 Spotify visualisation.</p></div>
-    <p class="note">The evidence below distinguishes the central Week 5 work from other workshop logs, so that different datasets and methods are not accidentally treated as one project.</p>
-  </section>
-
-  <section class="section" id="week5">
-    <div class="section-number">02 / CORE EVIDENCE</div>
-    <h2>Week 5 Core Evidence</h2>
-    <p>The following screenshots document the Tableau exploration and supporting preparation. They are included as evidence of the visualisation process, not as standalone proof of causal relationships.</p>
-    <div class="evidence-grid">
-      <figure><a href="assets/img/week5-tableau-sources.png" target="_blank" rel="noopener"><img src="assets/img/week5-tableau-sources.png" alt="Week 5 Tableau data sources view"></a><figcaption>Figure 1. Tableau data-source view, showing the data preparation and connection stage.</figcaption></figure>
-      <figure><a href="assets/img/week5-tableau-top-artists.png" target="_blank" rel="noopener"><img src="assets/img/week5-tableau-top-artists.png" alt="Week 5 Tableau top artists visualisation"></a><figcaption>Figure 2. Tableau exploration of top artists in the chart data.</figcaption></figure>
-      <figure><a href="assets/img/week5-tableau-scatter.png" target="_blank" rel="noopener"><img src="assets/img/week5-tableau-scatter.png" alt="Week 5 Tableau scatter plot"></a><figcaption>Figure 3. Tableau scatter plot used to explore relationships between chart variables.</figcaption></figure>
-      <figure><a href="assets/img/week5-yearly-volume.png" target="_blank" rel="noopener"><img src="assets/img/week5-yearly-volume.png" alt="Week 5 yearly volume visualisation"></a><figcaption>Figure 4. Yearly volume view, illustrating how aggregation choices affect the shape of the data.</figcaption></figure>
-    </div>
-    <div class="panel">
-      <h3>Data preparation notes</h3>
-      <ul>
-        <li>The working process included checking and cleaning the merged regional chart data before building visualisations.</li>
-        <li>A formula/import issue involving the text value <code>=LOVE</code> required attention so that it would be treated as text rather than a spreadsheet formula.</li>
-        <li>A duplicate-rank anomaly in the JP data was also noted during inspection and needed to be considered when interpreting comparisons.</li>
+  <div class="hub-container">
+    <!-- 左侧目录栏 -->
+    <aside class="sidebar">
+      <div class="sidebar-title">Evidence Directory</div>
+      <ul class="nav-list">
+        <li><a href="#sec-overview" class="nav-link active">00. Methodological Overview</a></li>
+        <li><a href="#sec-collection" class="nav-link">01. Weeks 4 &amp; 5 Data Collection</a></li>
+        <li><a href="#sec-spotify" class="nav-link">02. Spotify Prep &amp; Visuals</a></li>
+        <li><a href="#sec-ai" class="nav-link">03. AI Use &amp; Transparency</a></li>
       </ul>
-      <p class="note">These are process notes for critical reflection. Any final numerical claims should be checked against the cleaned dataset and the submitted Tableau workbook.</p>
-    </div>
-    <div class="file-list">
-      <a class="file-link" href="assets/data/Book1.twb" download><span><strong>Book1.twb</strong><br><span class="note">Tableau workbook used for the Week 5 visualisation</span></span><span class="tag">DOWNLOAD ↗</span></a>
-    </div>
-    <p class="note">The uploaded website archive contains the Tableau workbook but does not contain the merged CSV data file. If the workbook opens with a missing-data-source warning, reconnect it in Tableau to the cleaned merged CSV stored separately in your working files. I have not added a download link to a file that is not present in this archive.</p>
-  </section>
+    </aside>
 
-  <section class="section" id="other-weeks">
-    <div class="section-number">03 / WORKSHOP CONTEXT</div>
-    <h2>Earlier &amp; Later Workshop Logs</h2>
-    <p>These materials show other practical exercises across the module. They are included to provide context for the wider learning process, while keeping the Week 5 Spotify analysis clearly identified as the central evidence for this reflection.</p>
-    <div class="timeline">
-      <div class="timeline-item"><strong>Week 3 · BBC iPlayer web scraping</strong><p>Collected programme information from a public-facing website and considered what a scraped dataset can and cannot represent.</p><img src="assets/img/bbcprogs.png" alt="BBC programmes dataset evidence" loading="lazy"></div>
-      <div class="timeline-item"><strong>Week 4 · Public Reddit discussion filtering</strong><p>Worked with public r/UniUK discussion data and considered filtering, relevance and anonymisation. The working notes describe a reduction from 3,725 original records to 374 selected records; confirm these figures against the final analysis log before submission.</p><img src="assets/img/screenshot-Reddit_downloa.png" alt="Reddit data collection evidence" loading="lazy"></div>
-      <div class="timeline-item"><strong>Weeks 6–7 · Advertising data and classification</strong><p>Later exercises explored Google Ads-related material and preliminary text classification, extending the discussion of categories, labels and how analytical choices shape interpretation.</p><div class="evidence-grid"><figure><img src="assets/img/1-collect-data.png" alt="Data collection process screenshot" loading="lazy"><figcaption>Data collection process.</figcaption></figure><figure><img src="assets/img/2-=love.png" alt="Spreadsheet text-value issue screenshot" loading="lazy"><figcaption>Example of a text-value handling issue.</figcaption></figure></div></div>
-    </div>
-    <p class="note">Raw Reddit exports, usernames and identifiable post-level details are intentionally not reproduced on this public evidence page. Only selected, non-identifying process evidence is shown.</p>
-  </section>
+    <!-- 右侧内容主区 -->
+    <main>
+      <!-- 00 / 开头总说明 -->
+      <section id="sec-overview" class="content-section">
+        <span class="section-tag">00 / Methodological Focus &amp; Dataset Provenance</span>
+        <h2>Overview of Evidence &amp; Assessment Scope</h2>
+        <p>
+          This page brings together the data cleaning logs, source files, and visualisation screenshots that back up my <strong>COMM5780M Critical Reflection Essay</strong>. Because our assessment asks us to focus on one specific method, my written essay mainly centres on <strong>exploratory data visualisation</strong> using Tableau Public. However, since data collection and data visualisation are closely tied together—and I also touched on some of our earlier workshop collection work in the essay—I’ve laid out all the supporting evidence here so everything is easy to follow.
+        </p>
 
-  <section class="section" id="ai-use">
-    <div class="section-number">04 / TRANSPARENCY</div>
-    <h2>AI Use &amp; Copilot Guidance Log</h2>
-    <p>Microsoft Copilot was used as a step-by-step coding and troubleshooting assistant during the website-building process. Its role was supportive rather than a replacement for the practical analysis and critical decisions.</p>
-    <div class="panel">
-      <h3>Website development</h3>
-      <p>Copilot guided me through beginner-level HTML, CSS and JavaScript changes based on a GitHub Pages template. This included building the golden pixel-cat widget, its floating animation and three interactive actions, as well as refining the page layout and responsive styling.</p>
-      <h3>Data and writing support</h3>
-      <p>Copilot also helped troubleshoot the spreadsheet issue involving <code>=LOVE</code>, brainstorm preliminary approaches to text categorisation, and proofread English grammar.</p>
-      <h3>My own work</h3>
-      <p>I completed the final data cleaning decisions, Tableau charts and written arguments myself. I checked the outputs and made the final decisions about what to include and how to interpret the evidence.</p>
-    </div>
-    <p class="note">This description records the support used in this workflow. Please make sure it is consistent with the AI-use declaration and assessment guidance required by the module.</p>
-  </section>
-  <footer><p>The Learning Archive · COMM5780M · Evidence page for the final critical reflection.</p></footer>
-</main>
-</div>
-</body>
-</html>
+        <div class="callout-box">
+          <strong>Quick Navigation &amp; Linked Workshop Archives:</strong>
+          <ul style="margin-top: 0.5rem; margin-bottom: 0.5rem;">
+            <li><a href="#sec-collection" style="color:#ff6b00; font-weight:600;">01. Data Collection Reflection (Weeks 4 &amp; 5):</a> Reflections on our earlier Reddit data collection process, sources, and why I shifted to Spotify charts for the final essay.</li>
+            <li><a href="#sec-spotify" style="color:#ff6b00; font-weight:600;">02. Spotify Data Preparation &amp; Tableau Visualisation:</a> Step-by-step workflow of merging the 600-row dataset, handling platform formatting quirks, and the full visual findings from Figures 1–3.</li>
+            <li><a href="#sec-ai" style="color:#ff6b00; font-weight:600;">03. AI Use &amp; Transparency Note:</a> An honest breakdown of how I used GitHub and Microsoft Copilot while building this site, brainstorming categories, and checking my writing.</li>
+          </ul>
+          <div style="margin-top: 0.8rem;">
+            <a href="week-04.html" class="btn btn-outline
