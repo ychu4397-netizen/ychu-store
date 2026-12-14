@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Critical Reflection Evidence — The Learning Archive</title>
+  <style>
+    :root {
+      --bg-dark: #0d0d0d;
+      --bg-card: #151515;
+      --bg-sub: #101010;
+      --border-color: #2a2a2a;
+      --accent-orange: #ff6b00;
+      --accent-soft: rgba(255, 107, 0, 0.12);
+      --text-main: #f0f0f0;
+      --text-muted: #9e9e9e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.75;
+    }
+
+    .top-bar {
+      padding: 1rem 2rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111;
+    }
+    .top-bar a {
+      color: var(--accent-orange);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .hub-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 2.5rem;
+      padding: 2.5rem 2rem;
+    }
+
+    /* 左侧固定目录栏 */
+    .sidebar {
+      position: sticky;
+      top: 2rem;
+      align-self: start;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1.4rem 1.1rem;
+    }
+    .sidebar-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .nav-list { list-style: none; }
+    .nav-list li { margin-bottom: 0.45rem; }
+    .nav-link {
+      display: block;
+      padding: 0.55rem 0.75rem;
+      border-radius: 6px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.88rem;
+      border-left: 3px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .nav-link:hover {
+      color: var(--text-main);
+      background: rgba(255, 107, 0, 0.08);
+    }
+    .nav-link.active {
+      color: var(--accent-orange);
+      background: var(--accent-soft);
+      border-left-color: var(--accent-orange);
+      font-weight: 600;
+    }
+
+    /* 右侧内容卡片 */
+    .content-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      scroll-margin-top: 2rem;
+    }
+    .section-tag {
+      color: var(--accent-orange);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: 1.45rem;
+      margin: 0.3rem 0 1rem;
+      color: #fff;
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin: 1.4rem 0 0.6rem;
+      color: #ffb074;
+    }
+    p { margin-bottom: 1.1rem; color: #dcdcdc; }
+    ul { margin-left: 1.25rem; color: #dcdcdc; margin-bottom: 1rem; }
+    li { margin-bottom: 0.6rem; }
+
+    code {
+      background-color: #1e1e22;
+      color: var(--accent-orange);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .subtitle-meta {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .callout-box {
+      background: rgba(255, 107, 0, 0.07);
+      border-left: 3px solid var(--accent-orange);
+      padding: 1rem 1.25rem;
+      margin: 1.2rem 0;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .post-note {
+      background: var(--bg-sub);
+      border: 1px dashed var(--accent-orange);
+      border-radius: 6px;
+      padding: 1.4rem 1.5rem;
+      margin: 1.8rem 0;
+    }
+    .post-note p:last-child {
+      margin-bottom: 0;
+    }
+    .note-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      color: var(--accent-orange);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    blockquote {
+      background: #101010;
+      border-left: 3px solid #555;
+      padding: 0.9rem 1.2rem;
+      margin: 1rem 0;
+      color: #bdbdbd;
+      font-style: italic;
+      font-size: 0.94rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 0.4rem 0.6rem 0.4rem 0;
+      padding: 0.6rem 1.1rem;
+      background: var(--accent-orange);
+      color: #0d0d0d;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--accent-orange);
+      border: 1px solid var(--accent-orange);
+    }
+    .btn-outline:hover {
+      background: var(--accent-soft);
+    }
+
+    .fig-card {
+      border: 1px solid var(--border-color);
+      border-left: 3px solid var(--accent-orange);
+      border-radius: 6px;
+      padding: 1.1rem;
+      margin: 1.5rem 0;
+      background: var(--bg-sub);
+    }
+    .fig-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+      margin-bottom: 0.8rem;
+      background: #fff;
+    }
+    .fig-caption {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .fig-label {
+      color: var(--accent-orange);
+      font-weight: 700;
+      margin-right: 6px;
+    }
+
+    .fig-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin-bottom: 0.8rem;
+    }
+    .fig-grid img {
+      margin-bottom: 0;
+    }
+
+    /* 数据集与工作簿下载区块样式 */
+    .download-archive-box {
+      background: var(--bg-sub);
+      border: 1px solid var(--border-color);
+      border-left: 3px solid var(--accent-orange);
+      border-radius: 6px;
+      padding: 1.3rem 1.5rem;
+      margin: 1.5rem 0 1.8rem;
+    }
+    .download-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent-orange);
+      background: var(--accent-soft);
+      padding: 3px 8px;
+      border-radius: 3px;
+      margin-bottom: 0.5rem;
+    }
+    .download-archive-box h3 {
+      margin: 0 0 0.4rem 0;
+      font-size: 1.08rem;
+      color: #ffffff;
+    }
+    .download-archive-box > p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      line-height: 1.55;
+    }
+    .download-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.9rem;
+    }
+    .download-card {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.85rem 1rem;
+      background: var(--bg-card);
+      border: 1px solid #333;
+      border-radius: 5px;
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all 0.2s ease;
+    }
+    .download-card:hover {
+      border-color: var(--accent-orange);
+      background: #1c1612;
+      transform: translateY(-2px);
+    }
+    .file-badge {
+      flex-shrink: 0;
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-orange);
+      color: #0d0d0d;
+      font-weight: 800;
+      font-size: 0.78rem;
+      border-radius: 4px;
+    }
+    .file-info {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      min-width: 0;
+    }
+    .file-name {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .file-desc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .download-action {
+      flex-shrink: 0;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent-orange);
+      padding: 4px 9px;
+      border: 1px solid rgba(255, 107, 0, 0.4);
+      border-radius: 4px;
+    }
+    .download-card:hover .download-action {
+      background: var(--accent-orange);
+      color: #0d0d0d;
+    }
+
+    @media (max-width: 860px) {
+      .hub-container { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
+      .fig-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-bar">
+    <a href="index.html">← Back to Main Archive</a>
+    <span style="color: #888; font-size: 0.85rem;">COMM5780M · Critical Reflection Evidence &amp; Method Logs</span>
+  </header>
+
+  <div class="hub-container">
+    <!-- 左侧目录栏 -->
+    <aside class="sidebar">
+      <div class="sidebar-title">Evidence Directory</div>
+      <ul class="nav-list">
+        <li><a href="#sec-overview" class="nav-link active">00. Methodological Overview</a></li>
+        <li><a href="#sec-collection" class="nav-link">01. Weeks 4 &amp; 5 Data Collection</a></li>
+        <li><a href="#sec-spotify" class="nav-link">02. Spotify Prep &amp; Visuals</a></li>
+        <li><a href="#sec-ai" class="nav-link">03. AI Use &amp; Transparency</a></li>
+      </ul>
+    </aside>
+
+    <!-- 右侧内容主区 -->
+    <main>
+      <!-- 00 / 开头总说明 -->
+      <section id="sec-overview" class="content-section">
+        <span class="section-tag">00 / Methodological Focus &amp; Dataset Provenance</span>
+        <h2>Overview of Evidence &amp; Assessment Scope</h2>
+        <p>
+          This page brings together the data cleaning logs, source files, and visualisation screenshots that back up my <strong>COMM5780M Critical Reflection Essay</strong>. Because our assessment asks us to focus on one specific method, my written essay mainly centres on <strong>exploratory data visualisation</strong> using Tableau Public. However, because I view data collection and data visualisation as one continuous, interconnected workflow, which is also why I titled the cover page <em>Data Collection and Analysis</em> and touched on our earlier workshop collection work in the essay, I have laid out all the supporting evidence here so everything is easy to follow.
+        </p>
+
+        <div class="callout-box">
+          <strong>Quick Navigation &amp; Linked Workshop Archives:</strong>
+          <ul style="margin-top: 0.5rem; margin-bottom: 0.5rem;">
+            <li><a href="#sec-collection" style="color:#ff6b00; font-weight:600;">01. Data Collection Reflection (Weeks 4 &amp; 5):</a> Reflections on our earlier Reddit data collection process, sources, and why I shifted to Spotify charts for the final essay.</li>
+            <li><a href="#sec-spotify" style="color:#ff6b00; font-weight:600;">02. Spotify Data Preparation &amp; Tableau Visualisation:</a> Step-by-step workflow of merging the 600-row dataset, handling platform formatting quirks, and the full visual findings from Figures 1–3.</li>
+            <li><a href="#sec-ai" style="color:#ff6b00; font-weight:600;">03. AI Use &amp; Transparency Note:</a> An honest breakdown of how I used GitHub and Microsoft Copilot while building this site, brainstorming categories, and checking my writing.</li>
+          </ul>
+          <div style="margin-top: 0.8rem;">
+            <a href="week-04.html" class="btn btn-outline">→ Jump to Week 04 Archive (Reddit Scraping)</a>
+            <a href="week-05.html" class="btn btn-outline">→ Jump to Week 05 Archive (Filtering &amp; Tableau)</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / 第 4–5 周数据收集反思 -->
+      <section id="sec-collection" class="content-section">
+        <span class="section-tag">01 / Data Collection Reflection (Weeks 4 &amp; 5)</span>
+        <h2>From Noisy Forum Scraping to Platform Chart Exports</h2>
+        <p>
+          Although my final essay centres on exploratory data visualisation to stay focused on one primary method, the underlying reasons behind my methodological choices actually began during our Week 4 and Week 5 data collection workshops. Because those early reflections directly shaped my essay and were only briefly touched on in the main text, I have documented the full context here.
+        </p>
+        <p>
+          During the Week 4 and Week 5 seminars, our group used Communalytic to scrape discussions on the <code>r/UniUK</code> subreddit, searching for how UK university students talk about generative AI and AI-assisted reading. We initially collected <strong>3,725 posts</strong> and filtered them down to <strong>374 relevant entries</strong>. Working with that raw export quickly showed me how messy user-generated platform data is: because Reddit entries are conversational threads full of nuanced phrasing, categorising their underlying meaning requires heavy manual coding. When our tutor asked what key findings we could share during the seminar, it was actually difficult to give a clear-cut answer—the broad search scope left too much noise, and 374 threads were still too large for quick manual coding yet too thin for surface-level counts to reveal genuine student attitudes. As I shared in class, we really needed deeper qualitative reading inside the threads to make sense of the numbers.
+        </p>
+        <p>
+          For the scope of my final visual comparison, the Reddit dataset was simply too noisy and time-consuming to clean and code reliably. I even asked <strong>Microsoft Copilot</strong> for suggestions on organising the export, and it confirmed that unstructured forum discussions are difficult to classify automatically without extensive manual coding. That realisation led me to switch to structured Spotify Top 200 exports instead. Before downloading the separate UK, Japan, and Global files, I first used the in-class New Zealand chart spreadsheet for an initial exploratory test, which felt far more straightforward and visually intuitive. However, once I worked through the full cross-national comparison, I began noticing the structural trade-offs of relying on pre-packaged platform data—including the fact that cross-national comparisons are restricted strictly to markets where Spotify publishes official charts, leaving non-charting regions invisible from the outset.
+        </p>
+
+        <blockquote>
+          "Relying on downloadable Top 200 CSV files provided directly by Spotify places the researcher in a passive methodological position from the outset, because platform ecosystems control what records exist and how they are packaged... Weekly charts do not report raw plays: Spotify states that it generates stream numbers with a formula designed to protect chart integrity and reflect genuine listener engagement, so not every stream is eligible (Spotify, n.d.). Because the exact filtering formula is not disclosed and the table cuts off strictly at rank two hundred, how everyday listening is compressed into these counts cannot be examined from outside."
+          <br><span style="font-style: normal; font-size: 0.82rem; color: #888;">— Excerpt from Section 3 of the Critical Reflection Essay</span>
+        </blockquote>
+
+        <div class="fig-grid">
+          <div class="fig-card" style="margin: 0;">
+            <img src="assets/img/week5-ai-reading-filter.png" alt="Week 4-5 Reddit data filtering process" />
+            <div class="fig-caption"><strong>Weeks 4–5 Workshop Log:</strong> Filtering 3,725 <code>r/UniUK</code> Reddit posts on AI reading down to 374 entries before deciding to switch to Spotify chart data.</div>
+          </div>
+          <div class="fig-card" style="margin: 0;">
+            <img src="assets/img/week5-tableau-sources.png" alt="Week 5 in-class NZ dataset exploration" />
+            <div class="fig-caption"><strong>Week 5 Seminar Practice:</strong> Initial Tableau exploration using the in-class New Zealand chart file prior to downloading the UK, Japan, and Global Top 200 datasets.</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 1rem;">
+          <a href="week-04.html" class="btn btn-outline">Open Full Week 04 Page →</a>
+          <a href="week-05.html" class="btn btn-outline">Open Full Week 05 Page →</a>
+        </div>
+      </section>
+
+      <!-- 02 / Spotify 数据处理与 Tableau 可视化 -->
+      <section id="sec-spotify" class="content-section">
+        <span class="section-tag">02 / Spotify Data Preparation &amp; Tableau Visualisation</span>
+        <h2>Mapping Streaming Dominance Across the UK, Japan, and Global Charts</h2>
+        <div class="subtitle-meta">Dataset: Week ending 3 December 2026 (downloaded 11 December 2026) · 600 Rows</div>
+
+        <p>
+          To build a structured cross-country comparison for my final paper, I downloaded three weekly Top 200 chart CSV files directly from Spotify Charts—covering the UK, Japan, and Global markets for the week ending 3 December 2026. I merged them into a single 600-row dataset (<code>global+jp+en - All.csv</code>) and manually added a <code>Region</code> column to label and separate the data from these three places. Working with Spotify’s built-in categories felt super easy at first, though I quickly realized that’s purely because the platform has already pre-sorted everything for us. When preparing and importing the CSV files, I also ran into a <code>#NAME?</code> error row in the artist name column—caused by the Japanese group <code>=LOVE</code> starting with an equals sign and accidentally triggering a spreadsheet formula error—which was a great reminder that data tools aren't completely neutral and can affect our final results.
+        </p>
+
+        <div class="fig-card">
+          <div class="fig-grid">
+            <img src="assets/img/1-collect-data.png" alt="Merged 600-row dataset with manually added Region column" />
+            <img src="assets/img/2-=love.png" alt="#NAME? formula error caused by artist name =LOVE" />
+          </div>
+          <div class="fig-caption">
+            <span class="fig-label">DATA PREP</span> Merged 600-row dataset with the manual <code>Region</code> column (left), and a <code>#NAME?</code> parsing error triggered by the Japanese artist name <code>=LOVE</code> (right).
+          </div>
+        </div>
+
+        <!-- 数据集与 Tableau 工作簿下载区块（已移入 02 板块） -->
+        <div class="download-archive-box">
+          <span class="download-tag">DATA &amp; WORKBOOK ARCHIVE</span>
+          <h3>Raw Dataset &amp; Tableau Workbook Downloads</h3>
+          <p>
+            Download the merged 600-row Spotify weekly chart dataset (Global, Japan, and UK) alongside the original Tableau workbook file used to create the visualisations below.
+          </p>
+          <div class="download-grid">
+            <a href="assetdata/book1.twb" download="book1.twb" class="download-card">
+              <div class="file-badge">TWB</div>
+              <div class="file-info">
+                <span class="file-name">book1.twb</span>
+                <span class="file-desc">Tableau Workbook · Visualisation Source File</span>
+              </div>
+              <span class="download-action">Download ↓</span>
+            </a>
+
+            <a href="assetdata/spotify-all.csv" download="spotify-all.csv" class="download-card">
+              <div class="file-badge">CSV</div>
+              <div class="file-info">
+                <span class="file-name">spotify-all.csv</span>
+                <span class="file-desc">Dataset · Merged Global / JP / UK Weekly Charts</span>
+              </div>
+              <span class="download-action">Download ↓</span>
+            </a>
+          </div>
+        </div>
+
+        <p>
+          Once the data was inside Tableau, I started by comparing the top charting artists across these different markets, looking at how many songs they had on the chart alongside their total streams. I used regional filters and color-coded everything by <code>Region</code> so the differences would stand out right away. Looking at these charts, the first big takeaway for my paper became really clear: "global" pop doesn't mean everyone listens to the exact same thing. The UK and Global charts overlap heavily, both dominated by the same Western stars like Olivia Rodrigo, Ariana Grande, and Arctic Monkeys. Japan, on the other hand, is a completely different world—it’s almost entirely dominated by local bands and solo acts like <em>back number</em> and <em>Mrs. GREEN APPLE</em>, who often have over ten or twenty songs charting at the same time.
+        </p>
+
+        <div class="fig-card">
+          <div class="fig-grid">
+            <img src="assets/img/s1.png" alt="UK Top Artists in Tableau" />
+            <img src="assets/img/s2.png" alt="Japan Top Artists in Tableau" />
+          </div>
+          <div class="fig-caption">
+            <span class="fig-label">FIG 01</span> Top charting artists and stream concentration in the UK (left) versus Japan (right).
+          </div>
+        </div>
+
+        <p>
+          Next, I wanted to see how streaming numbers drop from Rank 1 down to Rank 200, so I plotted chart rank against total streams. The Global chart (in orange) starts way higher than the single-country markets and drops sharply within the top 20 before flattening out into a long tail. Both the UK (blue) and Japan (red) follow that same steep drop-off, showing just how concentrated listener attention is at the very top of the charts. Interestingly, the Japanese line also has a weird little spike right near Rank 198, which stood out as a fun data anomaly during my analysis.
+        </p>
+
+        <div class="fig-card">
+          <img src="assets/img/04.png" alt="Stream drop-off by chart rank across Global, UK, and Japan" />
+          <div class="fig-caption">
+            <span class="fig-label">FIG 02</span> Stream decay from Rank 1 to Rank 200 across Global (orange), UK (blue), and Japan (red).
+          </div>
+        </div>
+
+        <p>
+          I also looked into how long songs actually survive on the charts by comparing their "weeks on chart" with their weekly streams, especially focusing on the UK market. In the UK scatter plot, most tracks are clustered in the bottom-left corner with relatively short chart runs and moderate streams. A few big viral hits shoot up to 3M or 4M streams within their first 100 weeks, while the classic evergreen tracks on the far right—some staying on the chart for 300 to over 500 weeks—actually maintain steady, lower weekly streams.
+        </p>
+
+        <div class="fig-card">
+          <img src="assets/img/05.png" alt="UK scatter plot of weeks on chart versus weekly streams" />
+          <div class="fig-caption">
+            <span class="fig-label">FIG 03</span> Weeks on chart versus weekly streams in the UK (<code>Region: GB</code>).
+          </div>
+        </div>
+
+        <p>
+          Beyond those three main figures that went into my final essay, I also did a bit of extra exploring in Tableau. For instance, I made a distribution chart comparing weeks on chart across all three regions, which confirmed that songs tend to stick around much longer in Japan than in the fast-moving UK market. I also pulled up unfiltered full lists of top artists just to see the bigger picture beyond the top ten.
+        </p>
+
+        <div class="fig-card">
+          <img src="assets/img/03-box.png" alt="Weeks on chart distribution across GB, Global, and JP" />
+          <div class="fig-caption">
+            <span class="fig-label">EXPLORATION</span> Distribution of weeks on chart across GB, Global, and JP (<code>Sheet 1</code>).
+          </div>
+        </div>
+
+        <p>
+          Finally, I put everything together into an interactive dashboard with a <code>Region</code> filter on the top right so I could click through and compare the markets dynamically. Even though it was super helpful for exploring the data on my screen, I decided not to include the full dashboard in my actual paper. Cramming four different charts into one static image made the text and labels way too small to read properly, and some of the extra views overlapped with the points I was already making—so keeping just the three standalone figures worked much better for the final essay.
+        </p>
+
+        <div class="fig-card">
+          <img src="assets/img/截屏2026-12-14 06.40.51.png" alt="Interactive Tableau Dashboard combining all four views" />
+          <div class="fig-caption">
+            <span class="fig-label">DASHBOARD</span> Interactive multi-view workspace with dynamic <code>Region</code> filtering (excluded from the final static essay).
+          </div>
+        </div>
+
+        <div class="post-note">
+          <div class="note-badge">// POST-SUBMISSION NOTE · ADDED 14 DECEMBER 2026 · DATA: WEEK ENDING 3 DECEMBER 2026</div>
+          <p>
+            Looking closer at what the dashboard actually shows once you start clicking around, each of the four views tells a pretty distinct story. In the top artists view, the contrast between markets stands out right away: while the UK chart spreads its top spots across multiple Western artists—with names like sombr and Olivia Rodrigo having six charting tracks in the full dataset, alongside acts like Arctic Monkeys and Ariana Grande—the Japanese chart has <em>back number</em> alone holding 22 tracks. That might mean listeners in Japan tend to spread their plays across a single artist's wider catalog, though a single week of data obviously can't prove that on its own.
+          </p>
+          <p>
+            Moving down to the weeks-on-chart comparison, Japan’s median streak sits at roughly 100 weeks, which is way higher than both the UK and Global charts at around 40 weeks. This points to a much slower chart turnover in Japan, probably because older tracks keep getting replayed instead of getting pushed out by new releases every week.
+          </p>
+          <p>
+            Over on the UK scatter plot comparing weeks on chart against weekly streams, it turns out that staying on the chart longer doesn't actually bring in more streams. All the highest-streamed tracks have been on the chart for under 100 weeks, whereas most of the ultra-long-running songs sit steadily around 500,000 to 1 million streams. It looks like some songs act as steady background favorites over time, while newer hits draw massive, short bursts of attention.
+          </p>
+          <p>
+            Finally, the rank-versus-streams curve shows that streams drop off sharply right after the top few spots before flattening out into a long tail. Listener attention is heavily concentrated on just a handful of songs at the very top. Algorithmic recommendations and major playlists probably play a big role in driving that concentration, even though this dataset alone can't directly test it.
+          </p>
+        </div>
+
+        <p>
+          Looking back at the Dashboard itself, the reason I grouped those specific four sheets together was to build a complete picture from different angles: who dominates the charts at the top, how long songs survive, whether longevity actually equals higher weekly streams, and how fast listener attention drops down the list. The interactive linking between them was honestly the coolest part of using Tableau—clicking on a specific region in the top-right filter, or even selecting a single artist, instantly updates all four charts at once so you can see how a specific market behaves as a whole ecosystem.
+        </p>
+
+        <p>
+          Critically reflecting on this whole method, I think the biggest win was choosing those three specific regions—the UK, Japan, and Global—because the cross-cultural contrast worked so well and immediately proved that global streaming isn't totally homogenized. However, the timeframe was definitely a weak spot. Grabbing just a single weekly snapshot meant the data was heavily skewed by seasonal holiday listening, with classic Christmas tracks and artists like Michael Bublé, Band Aid, and Andy Williams suddenly flooding the UK and Global charts. A multi-week or year-round dataset would have given a much fairer picture of everyday listening habits.
+        </p>
+
+        <p>
+          More importantly, doing this project made me realize that data visualization is really great for presenting conclusions, rather than showing the messy process behind them. Because I was working with pre-filtered, pre-ranked data directly from Spotify Charts, the charts could only visualize the surface-level results that the platform had already packaged for us. Tableau can clearly show <em>what</em> is happening—like Japan holding onto songs longer while the UK churns through hits faster—but it can't explain <em>why</em> listeners behave that way or how the recommendation algorithm actually nudges them. To really unpack those cultural habits and platform mechanics, quantitative charts aren't enough on their own; you still need qualitative research to dig into the human stories and processes behind the numbers.
+        </p>
+      </section>
+
+      <!-- 03 / AI 使用透明说明 -->
+      <section id="sec-ai" class="content-section">
+        <span class="section-tag">03 / AI Use &amp; Transparency Note</span>
+        <h2>Actual Use of Generative AI Tools</h2>
+        <p>
+          I want to be completely transparent about where AI tools were—and weren’t—used across my website and coursework:
+        </p>
+        <ul>
+          <li><strong>Building This Website &amp; Interactive Cat Widget:</strong> This site is hosted on GitHub Pages using a starter template, and I learned how to code the floating golden kitten widget, interactive menus, and page layout step by step with guidance from <strong>Microsoft Copilot</strong>.</li>
+          <li><strong>Brainstorming Categories for Week 4–5 Reddit Data:</strong> When organising the raw <code>r/UniUK</code> Reddit spreadsheet from Weeks 4 and 5, I briefly used <strong>Microsoft Copilot</strong> to suggest initial topic categories. However, because forum posts are nuanced discussions that require human interpretation and manual coding, automated AI sorting wasn’t practical—so I only used it for initial brainstorming before switching to Spotify data.</li>
+          <li><strong>No AI Used on the Spotify Dataset:</strong> Preparing the Spotify dataset simply involved merging three CSV files and adding a <code>Region</code> label, so no AI tools were used to process, filter, or analyse the Spotify numbers.</li>
+          <li><strong>Language &amp; Grammar Check:</strong> Finally, I used AI tools to check grammar and improve sentence flow while drafting my written reflection.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const sections = document.querySelectorAll('.content-section');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const allAnchorLinks = document.querySelectorAll('a[href^="#"]');
+
+    // 1. 强制所有 # 锚点链接（包括左侧目录和框内链接）平滑滚动到对应位置
+    allAnchorLinks.forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          navLinks.forEach(link => link.classList.remove('active'));
+          const matchingNav = document.querySelector(`.nav-link[href="${targetId}"]`);
+          if (matchingNav) matchingNav.classList.add('active');
+        }
+      });
+    });
+
+    // 2. 手动上下滚动页面时，左侧目录自动跟着高亮
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 150) {
+          current = sec.getAttribute('id');
+        }
+      });
+      if (current) {
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === '#' + current) {
+            link.classList.add('active');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
