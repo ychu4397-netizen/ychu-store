@@ -244,4 +244,203 @@
             <li><a href="#sec-ai" style="color:#ff6b00; font-weight:600;">03. AI Use &amp; Transparency Note:</a> An honest breakdown of how I used GitHub and Microsoft Copilot while building this site, brainstorming categories, and checking my writing.</li>
           </ul>
           <div style="margin-top: 0.8rem;">
-            <a href="week-04.html" class="btn btn-outline
+            <a href="week-04.html" class="btn btn-outline">→ Jump to Week 04 Archive (Reddit Scraping)</a>
+            <a href="week-05.html" class="btn btn-outline">→ Jump to Week 05 Archive (Filtering &amp; Tableau)</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / 第 4–5 周数据收集反思 -->
+      <section id="sec-collection" class="content-section">
+        <span class="section-tag">01 / Data Collection Reflection (Weeks 4 &amp; 5)</span>
+        <h2>From Noisy Forum Scraping to Platform Chart Exports</h2>
+        <p>
+          Even though my final essay focuses on visualising Spotify charts, my thinking around data collection started during our Week 4 and Week 5 seminars. During those workshops, our group actively scraped UK university student discussions on Reddit (<code>r/UniUK</code>) using Communalytic (collecting 3,725 posts and filtering them down to 374 relevant entries).
+        </p>
+        <p>
+          Working with that raw Reddit export showed me how messy user-generated forum data really is. Because the entries are open-ended discussion threads, they can’t simply be charted straight away—they require heavy manual coding, and as I shared during our seminar discussion, you really need to read inside the actual comment threads to understand the qualitative context behind the numbers. For the scope of my final visual comparison, the Reddit dataset was too noisy and time-consuming to clean and code reliably, which is why I decided to switch to structured Spotify Top 200 exports instead.
+        </p>
+
+        <blockquote>
+          "Relying on downloadable Top 200 CSV files provided directly by Spotify places the researcher in a passive methodological position from the outset, because platform ecosystems control what records exist and how they are packaged... Weekly charts do not report raw plays: Spotify states that it generates stream numbers with a formula designed to protect chart integrity and reflect genuine listener engagement, so not every stream is eligible (Spotify, n.d.). Because the exact filtering formula is not disclosed and the table cuts off strictly at rank two hundred, how everyday listening is compressed into these counts cannot be examined from outside."
+          <br><span style="font-style: normal; font-size: 0.82rem; color: #888;">— Excerpt from Section 3 of the Critical Reflection Essay</span>
+        </blockquote>
+
+        <div class="fig-grid">
+          <div class="fig-card">
+            <img src="assets/img/week5-ai-reading-filter.png" alt="Week 4-5 Reddit data filtering process" />
+            <div class="fig-caption"><strong>Weeks 4–5 Workshop Log:</strong> Filtering noisy <code>r/UniUK</code> Reddit posts down to relevant entries before deciding to switch to Spotify chart data for cleaner cross-national visualisation.</div>
+          </div>
+          <div class="fig-card">
+            <img src="assets/img/week5-tableau-sources.png" alt="Week 5 in-class NZ dataset exploration" />
+            <div class="fig-caption"><strong>Week 5 Seminar Practice:</strong> Initial Tableau exploration using the in-class New Zealand chart dataset prior to independently downloading the UK, Japan, and Global Top 200 files.</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 0.8rem;">
+          <a href="week-04.html" class="btn btn-outline">Open Full Week 04 Page →</a>
+          <a href="week-05.html" class="btn btn-outline">Open Full Week 05 Page →</a>
+        </div>
+      </section>
+
+      <!-- 02 / Spotify 数据操作与论文可视化完整分析 -->
+      <section id="sec-spotify" class="content-section">
+        <span class="section-tag">02 / Spotify Data Preparation &amp; Tableau Visualisation</span>
+        <h2>Dataset Construction, Cleaning Logs &amp; Visual Findings</h2>
+        <p>
+          To build a structured cross-national comparison for the final essay, I downloaded three weekly Top 200 CSV files (United Kingdom, Japan, and Global, for the chart week ending 3 December 2026) directly from Spotify Charts and merged them into a single <strong>600-row dataset</strong> with a manually added <code>Region</code> column. (In line with Spotify's Terms of Use on redistributing raw platform chart files, only the processed Tableau workbook and process screenshots are hosted here.)
+        </p>
+
+        <div>
+          <a href="assets/data/Book1.twb" class="btn" download>↓ Download Tableau Workbook (Book1.twb)</a>
+          <a href="assets/data/regional-nz-weekly-2025-10-23.xlsx" class="btn btn-outline" download>↓ Week 5 In-Class NZ Dataset (.xlsx)</a>
+        </div>
+
+        <h3>Step 1: Spreadsheet Preparation &amp; Formula Glitch (<code>=LOVE</code>)</h3>
+        <p>
+          When opening the raw CSV files in Google Sheets/Excel to check column alignment and add the <code>Region</code> identifier before importing into Tableau, the Japanese idol group name <code>=LOVE</code> triggered a spreadsheet formula error because of its leading equals sign. This highlighted how software tools actively intervene in cultural text strings even before visual plotting begins.
+        </p>
+
+        <div class="fig-card">
+          <img src="assets/img/2-=love.png" alt="Spreadsheet formula error triggered by =LOVE" />
+          <div class="fig-caption"><strong>Data Preparation Log:</strong> Leading equals sign in <code>=LOVE</code> triggering a formula parse error during initial spreadsheet inspection prior to Tableau import.</div>
+        </div>
+
+        <h3>Step 2: Visual Exploration &amp; Analytical Findings (Figures 1–3)</h3>
+        <p>
+          Across the three visualisations generated in Tableau Public, switching chart types revealed how visual encoding choices shape what appears as "normal" chart longevity versus "anomalous" listener behaviour:
+        </p>
+
+        <!-- Figure 1 -->
+        <div class="fig-card">
+          <img src="assets/img/03-box.png" alt="Figure 1 Box Plot of Weeks on Chart by Region" />
+          <div class="fig-caption">
+            <strong>Essay Figure 1 (Website Archive Fig. 03) — Box Plot of Weeks on Chart by Region:</strong>
+            Comparing chart tenure across the UK (GB), Global, and Japan (JP) highlights stark structural differences in chart turnover. While the UK Top 200 is heavily compressed near the bottom (low median tenure driven by rapid weekly turnover, alongside rare long-running outliers), Japan exhibits a noticeably higher median and wider interquartile spread, reflecting sustained catalogue and domestic fan-driven longevity.
+          </div>
+        </div>
+
+        <!-- Figure 2 -->
+        <div class="fig-card">
+          <img src="assets/img/final-assignment-04-streams-by-rank.webp" alt="Figure 2 Line Chart of Streams by Rank" />
+          <div class="fig-caption">
+            <strong>Essay Figure 2 (Website Archive Fig. 04) — Weekly Streams by Chart Rank (1–200):</strong>
+            Plotting rank against weekly streams exposes extreme winner-take-all concentration at the very top of the chart followed by a steep power-law drop-off into a flat long tail. It also shows how absolute scale compresses regional curves (Global reaches ~45M streams at Rank 1, whereas GB peaks around ~4.4M and JP around ~3.4M), making lower-tier fluctuations in national markets appear visually flat on a shared linear axis. (Note: the small upward bump near Rank 198 on the JP line stems from duplicate-rank rows in the merged export where Tableau's <code>SUM(Streams)</code> aggregated two entries at that rank.)
+          </div>
+        </div>
+
+        <!-- Figure 3 -->
+        <div class="fig-card">
+          <img src="assets/img/final-assignment-05-gb-scatter.webp" alt="Figure 3 Scatter Plot of Weeks on Chart vs Streams in UK" />
+          <div class="fig-caption">
+            <strong>Essay Figure 3 (Website Archive Fig. 05) — Weeks on Chart vs. Weekly Streams (UK Top 200):</strong>
+            Mapping consecutive weeks against weekly streams reveals an L-shaped decoupling between chart longevity and immediate streaming volume. High-stream tracks cluster on the far left with very short consecutive streaks (driven by newly charting hits and seasonal re-entries whose streak counters reset), whereas long-running catalogue tracks along the bottom-right maintain modest weekly streams over hundreds of consecutive weeks. Furthermore, because Spotify resets consecutive week counters whenever a track drops out of the Top 200, multi-year seasonal classics appear artificially "new" on the horizontal axis.
+          </div>
+        </div>
+
+        <h3>Figure Numbering Concordance (Essay PDF vs. Website Archive)</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Essay PDF Figure Number</th>
+              <th>Website Archive Filename / Label</th>
+              <th>Tableau Visualisation Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Figure 1</strong> (Section 4)</td>
+              <td>Figure 03 (<code>03-box.png</code>)</td>
+              <td>Regional Box Plot (Weeks on Chart across GB, Global, JP)</td>
+            </tr>
+            <tr>
+              <td><strong>Figure 2</strong> (Section 4)</td>
+              <td>Figure 04 (<code>final-assignment-04-streams-by-rank.webp</code>)</td>
+              <td>Multi-Region Line Chart (Rank 1–200 vs. Weekly Streams)</td>
+            </tr>
+            <tr>
+              <td><strong>Figure 3</strong> (Section 4)</td>
+              <td>Figure 05 (<code>final-assignment-05-gb-scatter.webp</code>)</td>
+              <td>Scatter Plot (Consecutive Weeks on Chart vs. Streams, UK)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 03 / AI 使用透明说明 -->
+      <section id="sec-ai" class="content-section">
+        <span class="section-tag">03 / AI Use &amp; Transparency Note</span>
+        <h2>Actual Use of Generative AI Tools</h2>
+        <p>
+          I want to be completely transparent about where AI tools were—and weren’t—used across my website and coursework:
+        </p>
+        <ul>
+          <li><strong>Building This Website &amp; Interactive Cat Widget:</strong> This site is hosted on GitHub Pages using a starter template, and I learned how to code the floating golden kitten widget, interactive menus, and page layout step by step with guidance from <strong>Microsoft Copilot</strong>.</li>
+          <li><strong>Brainstorming Categories for Week 4–5 Reddit Data:</strong> When organising the raw <code>r/UniUK</code> Reddit spreadsheet from Weeks 4 and 5, I briefly used <strong>Microsoft Copilot</strong> to suggest initial topic categories. However, because forum posts are nuanced discussions that require human interpretation and manual coding, automated AI sorting wasn’t practical—so I only used it for initial brainstorming before switching to Spotify data.</li>
+          <li><strong>No AI Used on the Spotify Dataset:</strong> Preparing the Spotify dataset simply involved merging three CSV files and adding a <code>Region</code> label, so no AI tools were used to process, filter, or analyse the Spotify numbers.</li>
+          <li><strong>Language &amp; Grammar Check:</strong> Finally, I used AI tools to check grammar and improve sentence flow while drafting my written reflection.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const sections = document.querySelectorAll('.content-section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 130) {
+          current = sec.getAttribute('id');
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+ <script>
+    const sections = document.querySelectorAll('.content-section');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const allAnchorLinks = document.querySelectorAll('a[href^="#"]');
+
+    // 1. 强制所有 # 锚点链接（包括左侧目录和框内链接）平滑滚动到对应位置
+    allAnchorLinks.forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // 同步更新左侧高亮
+          navLinks.forEach(link => link.classList.remove('active'));
+          const matchingNav = document.querySelector(`.nav-link[href="${targetId}"]`);
+          if (matchingNav) matchingNav.classList.add('active');
+        }
+      });
+    });
+
+    // 2. 手动上下滚动页面时，左侧目录自动跟着高亮
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 150) {
+          current = sec.getAttribute('id');
+        }
+      });
+      if (current) {
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === '#' + current) {
+            link.classList.add('active');
+          }
+        });
+      }
+    });
+  </script>
