@@ -1,0 +1,401 @@
+rank,uri,artist_names,track_name,source,peak_rank,previous_rank,weeks_on_chart,streams,Region
+1,spotify:track:0bYg9bo50gSsH3LtXe2SQn,Mariah Carey,All I Want for Christmas Is You,Columbia,1,6,80,37711761,Global
+2,spotify:track:2FRnf9qhLbvw8fu4IBXx78,Wham!,Last Christmas,Epic,1,5,74,36997726,Global
+3,spotify:track:4HCOHRCSQelz2GPX8iTamO,"Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard","Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]","Take-Two Interactive Software, Inc. / Rockstar Games / Because Music",1,1,5,30845687,Global
+4,spotify:track:7MOO89Qv9AV7VZkt5mcqA8,Ashe,Stop The Wedding!,Atlantic Records,2,2,12,29415643,Global
+5,spotify:track:3h5T5JypYU7huFiVYhv1dr,"KAROL G, Judeline, rusowsky",BbY WOW,Bichota/Interscope Records,1,3,16,27405451,Global
+6,spotify:track:2EjXfH91m7f8HiJN1yQg97,Brenda Lee,Rockin' Around The Christmas Tree,MCA Nashville,3,20,63,27085025,Global
+7,spotify:track:7vQbuQcyTflfCIOu3Uzzya,Bobby Helms,Jingle Bell Rock,Geffen,4,19,62,26259768,Global
+8,spotify:track:0lizgQ7Qw35od7CYaoMBZb,Ariana Grande,Santa Tell Me,Universal Records,3,23,63,24759072,Global
+9,spotify:track:7uoFMmxln0GPXQ0AcCBXRq,Sia,Snowman,Monkey Puzzle/Atlantic,8,18,51,23927714,Global
+10,spotify:track:55pBIZO1cqoldeqpp5WR7H,Olivia Rodrigo,the cure,Olivia Rodrigo PS,2,7,28,23578803,Global
+11,spotify:track:3nAp4IvdMPPWEH9uuXFFV5,Kelly Clarkson,Underneath the Tree,RCA Records Label,7,33,50,23533375,Global
+12,spotify:track:1o9mAOmNm3wT2NdyGV1Ard,Jamie Miller,Babydoll,Republic Records,7,10,9,22665984,Global
+13,spotify:track:2sFepQNyl1WjpROruP8bJ0,Tate McRae,Housewife,RCA Records Label,1,4,7,22263716,Global
+14,spotify:track:6VDw2mGBIa4csypjOhS6JT,"Fuerza Regida, Grand Theft Auto VI",Suzuki (from GTAVI: The Album),Atlantic Records,8,8,7,20988689,Global
+15,spotify:track:70cHKK8bHAfJrOGVnfRG9J,ADÉLA,Nicole Kidman,Capitol Records,2,9,13,20317749,Global
+16,spotify:track:2uFaJJtFpPDc5Pa95XzTvg,Dean Martin,Let It Snow! Let It Snow! Let It Snow!,Capitol Records,6,59,46,20229771,Global
+17,spotify:track:1rv46mRwDqMEhOBZ7vODg3,Michael Bublé,It's Beginning to Look a Lot like Christmas,Reprise,6,51,57,19964433,Global
+18,spotify:track:5hslUAKq9I9CG2bAulFkHN,Andy Williams,It's the Most Wonderful Time of the Year,Columbia/Legacy,7,55,55,19937444,Global
+19,spotify:track:6U9VpmP3dEinuezxCJ2Zg9,ADÉLA,Ain't In LA,Capitol Records,3,11,18,19842401,Global
+20,spotify:track:7qjZnBKE73H4Oxkopwulqe,sombr,back to friends,Warner Records,1,12,89,19275842,Global
+21,spotify:track:0oPdaY4dXtc3ZsaG17V972,José Feliciano,Feliz Navidad,RCA/BMG Heritage,8,72,46,19143313,Global
+22,spotify:track:7fUYUcWy853HS8YJn0b3Sr,The Ronettes,Sleigh Ride,Legacy Recordings,12,97,42,17452421,Global
+23,spotify:track:49j6SvuvWfbEKZKzsHCdLJ,Olivia Rodrigo,stupid song,Olivia Rodrigo PS,1,17,25,17365043,Global
+24,spotify:track:0eAuGrXyGFYwur9ARUe7LJ,Malcolm Todd,Earrings,Columbia,1,14,36,16955159,Global
+25,spotify:track:2009X8GyWTqyxIdzAEYW6N,Katy Perry,The One That Got Away,Capitol Records,4,13,37,16891870,Global
+26,spotify:track:7ujApz6iFP3PmKIDGcaGbe,SIENNA SPIRO,Great Expectation,Capitol Records,18,24,21,16214780,Global
+27,spotify:track:6QFCMUUq1T2Vf5sFUXcuQ7,"Justin Bieber, Nicki Minaj",Beauty And A Beat,RBMG/Def Jam,1,15,39,16129164,Global
+28,spotify:track:4WFgvKVfEhb3IUAFGrutTR,Ravyn Lenae,Love Me Not,Atlantic Records,8,30,89,15779534,Global
+29,spotify:track:7xapw9Oy21WpfEcib2ErSA,Justin Bieber,Mistletoe,RBMG/Def Jam,15,93,50,15750101,Global
+30,spotify:track:2ggxtMt8Y6kFkoJonQ1gSO,Darlene Love,Christmas (Baby Please Come Home),Legacy Recordings,18,107,30,15723665,Global
+31,spotify:track:1qbmS6ep2hbBRaEZFpn7BX,Olivia Dean,Man I Need,PLG - Capitol,3,21,67,15721390,Global
+32,spotify:track:30YpKShBDGUAGfUx2BfVIb,"Travis Scott, Grand Theft Auto VI",Burn This Shit Down (from GTAVI: The Album),Atlantic Records,32,-1,1,15452157,Global
+33,spotify:track:3qhlB30KknSejmIvZZLjOD,Djo,End of Beginning,Djo,1,31,146,15362068,Global
+34,spotify:track:7so0lgd0zP2Sbgs2d7a1SZ,"Lady Gaga, Bruno Mars",Die With A Smile,Interscope Records,1,26,120,15280890,Global
+35,spotify:track:0cQVqPuHQP4KEwc7ZUQmj6,The Neighbourhood,Sweater Weather,Columbia,13,22,327,15213135,Global
+36,spotify:track:6tjituizSxwSmBB5vtgHZE,Michael Bublé,Holly Jolly Christmas,Reprise,12,113,48,15102910,Global
+37,spotify:track:3zslQ5Mhpez7nivcOs3dXn,The Goo Goo Dolls,Iris,Warner Records,9,29,170,14984334,Global
+38,spotify:track:7scFxt9VhL4FJwuPSfRlfN,Ella Langley,Choosin' Texas,SAWGOD/Columbia,15,25,48,14913457,Global
+39,spotify:track:1mKXFLRA179hdOWQBwUk9e,"P!nk, Nate Ruess",Just Give Me a Reason (feat. Nate Ruess),RCA Records Label,13,16,17,14840481,Global
+40,spotify:track:68lbSrXDORS51pmyjZv712,BTS,SWIM,BIGHIT MUSIC,1,28,37,14722870,Global
+41,spotify:track:4ahIZE1DJMjXcbw2DbXn3l,Anuel AA,Vuelve,"Real Hasta La Muerte, LLC",41,115,2,14529680,Global
+42,spotify:track:0QPdjsMOUhwouq1NS3HwfQ,Harry Styles,Coming Up Roses,Columbia,18,37,10,14368538,Global
+43,spotify:track:4qW3BbQAwZsrnu8a3ZRdyT,Temper City,Self Aware,Temper City under exclusive license to Thirty Knots,5,27,35,14233512,Global
+44,spotify:track:003vvx7Niy0yvhvHt4a68B,The Killers,Mr. Brightside,Island Records,25,34,249,14194931,Global
+45,spotify:track:0quNm8c3QIzX86qnIXp5in,"Anuel AA, De La Rose",Sexo Nama,"Real Hasta La Muerte, LLC",45,-1,1,14108944,Global
+46,spotify:track:0vGKL7wzfkhzGEJScbYt7N,"Neton Vega, Fuerza Regida",Olimpo,Josa Records,43,43,5,14009725,Global
+47,spotify:track:3QGsuHI8jO1Rx4JWLUh9jd,Shawn Mendes,Treat You Better,Island Records,18,32,85,13902995,Global
+48,spotify:track:21IYMdzTrzSe191Cy5eMap,Gigi Perez,Sailor Song,"Outtahere, LLC / Island Records",7,36,120,13872685,Global
+49,spotify:track:7yNf9YjeO5JXUE3JEBgnYc,Dominic Fike,Babydoll,Columbia,1,40,55,13750373,Global
+50,spotify:track:3fV4G0Ane0m5VEBu75OrOK,"Anuel AA, Haze",Amanece,"Real Hasta La Muerte, LLC",45,148,31,13589899,Global
+51,spotify:track:3iy2QuCtCzpWnR6tia39AB,Ariana Grande,hate that i made you love me,Republic Records,1,46,27,13319685,Global
+52,spotify:track:27RYrbL6S02LNVhDWVl38b,"John Lennon, Yoko Ono",Happy Xmas (War Is Over) - Remastered 2010,EMI Catalogue,13,-1,43,13313406,Global
+53,spotify:track:1fzIMn5fBCUIQuSYqc7VCw,Nat King Cole,The Christmas Song (Merry Christmas To You) - Remastered 1999,UME - Global Clearing House,16,-1,43,13262260,Global
+54,spotify:track:5XeFesFbtLpXzIVDNQP22n,Arctic Monkeys,I Wanna Be Yours,Domino Recording Co,15,39,230,13210226,Global
+55,spotify:track:6dOtVTDdiauQNBQEDOtlAB,Billie Eilish,BIRDS OF A FEATHER,Darkroom/Interscope Records,1,49,133,13177342,Global
+56,spotify:track:70LcF31zb1H0PyJoS1Sx1r,Radiohead,Creep,XL Recordings,27,38,157,13143486,Global
+57,spotify:track:5Ohxk2dO5COHF1krpoPigN,Harry Styles,Sign of the Times,Columbia,14,50,81,12878809,Global
+58,spotify:track:7bxaFZ1O3cHkgLKMsdC3xR,Tame Impala,Loser,Columbia,2,35,18,12855329,Global
+59,spotify:track:2TE4xW3ImvpltVU0cPcKUn,Shakin' Stevens,Merry Christmas Everyone,Sony Music CG,22,-1,42,12753648,Global
+60,spotify:track:7CyPwkp0oE8Ro9Dd5CUDjW,"The Weeknd, JENNIE, Lily-Rose Depp","One Of The Girls (with JENNIE, Lily Rose Depp)",XO / Republic Records,3,45,165,12663992,Global
+61,spotify:track:1JSTJqkT5qHq8MDJnJbRE1,The Police,Every Breath You Take,Polydor Records,8,42,260,12620691,Global
+62,spotify:track:2XCT6boK7AFba6av4NOIj7,Felipe e Rodrigo,Pós - Ao Vivo,WM Brazil,12,41,8,12491293,Global
+63,spotify:track:1SV1fxF65n9NhRHp3KlBuu,Paul McCartney,Wonderful Christmastime - Edited Version / Remastered 2011,Paul McCartney Catalog,15,-1,44,12413515,Global
+64,spotify:track:0tW2gwaRzFQQrgr2UCO56G,"Hamza Malik, Zain Zohaib",Alfaaz,Chakor,37,44,9,12262175,Global
+65,spotify:track:2RkZ5LkEzeHGRsmDqKwmaJ,Alex Warren,Ordinary,Atlantic Records,1,47,95,12234122,Global
+66,spotify:track:3sK8wGT43QFpWrvNQsrQya,Bad Bunny,DtMF,Rimas Entertainment LLC.,1,71,100,12186729,Global
+67,spotify:track:7J1uxwnxfQLu4APicE5Rnj,Michael Jackson,Billie Jean,Epic,1,48,80,12051729,Global
+68,spotify:track:2lpygKqzPFtItQ4ss3cgfb,"Mac Miller, Ty Dolla $ign",Cinderella (feat. Ty Dolla $ign),Warner Records,21,53,28,11779978,Global
+69,spotify:track:3QaPy1KgI7nu9FJEQUgn6h,Billie Eilish,WILDFLOWER,Darkroom/Interscope Records,9,74,133,11727324,Global
+70,spotify:track:56V7nzrqr6Sq1uFym4odwa,"El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",Cuando No Era Cantante RMX - Remix,El Bogueto,30,65,50,11652716,Global
+71,spotify:track:0JXXNGljqupsJaZsgSbMZV,Miguel,Sure Thing,Jive,14,68,106,11472924,Global
+72,spotify:track:7MXVkk9YMctZqd1Srtv4MB,"The Weeknd, Daft Punk",Starboy,The Weeknd/Lyric,1,57,322,11395996,Global
+73,spotify:track:5y2ijHECwFYWqcAHKTZgzD,Bruno Mars,Risk It All,Atlantic Records,3,70,40,11392856,Global
+74,spotify:track:7G8EmDx7L5zRHb6rBJDqEG,Faouzia,UNETHICAL,FAOUZIA MUSIC INC.,74,77,9,11354078,Global
+75,spotify:track:58ge6dfP91o9oXMzq3XkIS,Arctic Monkeys,505,Domino Recording Co,43,56,256,11331647,Global
+76,spotify:track:5FVd6KXrgO9B3JPmC8OPst,Arctic Monkeys,Do I Wanna Know?,Domino Recording Co,61,61,166,11321542,Global
+77,spotify:track:5qqabIl2vWzo9ApSC317sa,Oasis,Wonderwall - Remastered,Big Brother Recordings Ltd,4,58,166,11258619,Global
+78,spotify:track:4tHqQMWSqmL6YjXwsqthDI,John Williams,"Carol of the Bells (From ""Home Alone"" Soundtrack)",Masterworks,28,-1,21,11250832,Global
+79,spotify:track:3fRCAPMMZ8l8P9YKI6OCzD,Olivia Rodrigo,drop dead,Olivia Rodrigo PS,2,69,33,11239312,Global
+80,spotify:track:6HU7h9RYOaPRFeh0R3UeAr,Olivia Rodrigo,deja vu,Olivia Rodrigo PS,3,52,99,11236755,Global
+81,spotify:track:3DaqQ9fD4CAWrGCN3pWiso,"Anuel AA, Ovy On The Drums",Neblina,"Real Hasta La Muerte, LLC",81,-1,1,11213489,Global
+82,spotify:track:1LUCL6kxvKLeg5DHVJuOBJ,Anuel AA,Se Toco El T#tito Con Mi Gl*ck,"Real Hasta La Muerte, LLC",82,-1,1,10985975,Global
+83,spotify:track:5g7sDjBhZ4I3gcFIpkrLuI,Bruno Mars,Locked out of Heaven,Atlantic Records,18,54,226,10976049,Global
+84,spotify:track:7gkZNvBHfI30qG7hA0eopT,SIENNA SPIRO,Die On This Hill,Capitol Records,9,81,51,10911964,Global
+85,spotify:track:0COqiPhxzoWICwFCS4eZcp,Evanescence,Bring Me To Life,The Bicycle Music Company,47,62,87,10892013,Global
+86,spotify:track:3oTuTpF1F3A7rEC6RKsMRz,"Dave, Tems",Raindance (feat. Tems),Neighbourhood,6,79,53,10776877,Global
+87,spotify:track:5yJaXWIErrrsjQ3J0eR5aK,Lord Huron,The Night We Met,Lord Huron,15,64,215,10764981,Global
+88,spotify:track:53iuhJlwXhSER5J2IYYv1W,Taylor Swift,The Fate of Ophelia,Taylor Swift,1,78,61,10735403,Global
+89,spotify:track:03mxohHsDtJf7B95DK7gvg,Anuel AA,Las mas bonitas son p#tas,"Real Hasta La Muerte, LLC",89,198,7,10698279,Global
+90,spotify:track:77fL8ATR0dpUDLI0XLmDBV,Noah Kahan,Orbiter,Mercury Records,88,88,17,10671998,Global
+91,spotify:track:2pXpURmn6zC5ZYDMms6fwa,"Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra",It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra),RCA Records Label,23,-1,40,10653047,Global
+92,spotify:track:6sGIMrtIzQjdzNndVxe397,Olivia Dean,So Easy (To Fall In Love),PLG - Capitol,6,63,62,10548456,Global
+93,spotify:track:2lTm559tuIvatlT1u0JYG2,Bad Bunny,BAILE INoLVIDABLE,Rimas Entertainment LLC.,2,101,100,10508257,Global
+94,spotify:track:0kosUz0jePvjiz4ctmR6wL,"Shakira, Burna Boy",Dai Dai,Sony Music Latin,1,66,28,10495765,Global
+95,spotify:track:7koaKeYj2Xkw1vItkRUlX4,"Dua Lipa, Grand Theft Auto VI",Go Easy (from GTAVI: The Album),Atlantic Records,67,67,2,10483762,Global
+96,spotify:track:0UOG0zUn7t8m8QcxfzR7AH,Bleachers,"Merry Christmas, Please Don't Call",Dirty Hit,96,151,4,10478606,Global
+97,spotify:track:1ApUYfDejOBvrTnar2Wyf3,Season 25,Shotta's.,Season 25,60,60,4,10413247,Global
+98,spotify:track:27qAMKrDdKEs8HDXcvR24R,Chris Rea,Driving Home for Christmas - 2019 Remaster,Rhino,21,-1,41,10407243,Global
+99,spotify:track:1KGi9sZVMeszgZOWivFpxs,TLC,No Scrubs,Arista/LaFace Records,55,75,13,10254741,Global
+100,spotify:track:4kX7xkopoXZCfE1D6fNwl2,Olivia Rodrigo,honeybee,Olivia Rodrigo PS,6,90,25,10229475,Global
+101,spotify:track:6J5kc12BW5HuP3d7C3vvx8,Bad Bunny,EoO,Rimas Entertainment LLC.,4,82,100,10155285,Global
+102,spotify:track:4RuRAwMmuBxw4QsKeFVhxh,"João Gustavo e Murilo, Grelo",Postinho de Gasolina,Grannada Music,45,73,10,10105204,Global
+103,spotify:track:5uEAwz0xd8qsvVmWs5O5nQ,"Anuel AA, Cosculluela, Chris Jedi",Los Diablos,"Real Hasta La Muerte, LLC",103,-1,1,10079709,Global
+104,spotify:track:3VYSKGBdjbGC4owpHULCPe,FINNEAS,My Moon My Man,"OYOY, Inc. under exclusive license to Interscope Records",104,-1,1,10078529,Global
+105,spotify:track:0KKkJNfGyhkQ5aFogxQAPU,Bruno Mars,That's What I Like,Atlantic Records,6,76,214,10044991,Global
+106,spotify:track:1zi7xx7UVEFkmKfv06H8x0,"Drake, Wizkid, Kyla",One Dance,Cash Money Records/Young Money Ent./Universal Rec.,12,83,307,9996248,Global
+107,spotify:track:3lIHa4fUwNKOCSS5k3Za0i,Steve Lacy,nothing,L-M Records/RCA Records,96,96,4,9957937,Global
+108,spotify:track:4Yg2w0P29BBBMixyeNjDtj,Band Aid,Do They Know It's Christmas? - 1984 Version,EMI,12,-1,43,9934579,Global
+109,spotify:track:0gEB9vrVVCyXInp9BTY5Bf,Nat King Cole,Deck The Hall - Remastered 1999,UME - Global Clearing House,52,-1,15,9864089,Global
+110,spotify:track:3ZhV3K4tmdYofyLKPS5KqF,"Rito Riba, Siddhant Kaushal",Dilruba Dilnasheen,PlayDMF,80,80,2,9863180,Global
+111,spotify:track:2xql0pid3EUwW38AsywxhV,The Neighbourhood,Reflections,Columbia,62,91,17,9800506,Global
+112,spotify:track:1PREzVLuDT6PSE9sej4wnV,"Fuerza Regida, Grupo Frontera",COQUETA,Rancho Humilde/Streetmob Records/Grupo Frontera/Sony Music Latin,88,106,82,9730498,Global
+113,spotify:track:79RJg6MqIJlBuedcMqB9F0,sombr,My Body Isn't Ready,Warner Records,88,147,14,9727857,Global
+114,spotify:track:0MUXBhPUDF8or0kfQ0EHwV,"Sam Fender, Olivia Dean",Rein Me In (with Olivia Dean),Polydor Records,51,124,40,9586881,Global
+115,spotify:track:5qnlh7u60H8KwUvGF4cBDz,Linkin Park,In the End,Warner Records,22,86,172,9534118,Global
+116,spotify:track:6r6IPuFvUX72kQGc9b46rk,Emmanuel Cortes,Amor,RC Music,86,109,24,9515264,Global
+117,spotify:track:7qiZfU4dY1lWllzX7mPBI3,Ed Sheeran,Shape of You,Atlantic Records UK,1,95,443,9483834,Global
+118,spotify:track:1aUTJpaxVd8LpUfbb19wZH,Coldplay,Yellow,Parlophone UK,19,84,311,9461431,Global
+119,spotify:track:3xkHsmpQCBMytMJNiDf3Ii,Benson Boone,Beautiful Things,"Night Street Records, Inc./Warner Records Inc.",1,104,150,9434580,Global
+120,spotify:track:1oAwsWBovWRIp7qLMGPIet,Cigarettes After Sex,Apocalypse,Partisan Records,53,92,227,9409779,Global
+121,spotify:track:2O3MQ6H3gjrIWDcpeTrikT,"Kelly Clarkson, Ariana Grande","Santa, Can’t You Hear Me",Atlantic Records,32,-1,16,9392056,Global
+122,spotify:track:1EqRuhrJZU5R7aeWyw1z8D,SHEAN,ako ang bagyo,SHEAN,79,99,5,9387760,Global
+123,spotify:track:7JJmb5XwzOO8jgpou264Ml,Shawn Mendes,There's Nothing Holdin' Me Back,Island Records,5,125,113,9233135,Global
+124,spotify:track:2LBqCSwhJGcFQeTHMVGwy3,The Weeknd,Die For You,The Weeknd/Lyric,12,120,237,9232815,Global
+125,spotify:track:2yPoXCs7BSIUrucMdK5PzV,"Rihanna, JAŸ-Z",Umbrella,Def Jam Recordings,59,108,30,9224524,Global
+126,spotify:track:2uXlHCUbq9OMUwx3hrk06o,Vance Joy,Riptide,Atlantic Records,30,102,303,9217237,Global
+127,spotify:track:7BqBn9nzAq8spo5e7cZ0dJ,Bruno Mars,Just the Way You Are,Elektra (NEK),34,89,201,9207079,Global
+128,spotify:track:0RiRZpuVRbi7oqRdSMwhQY,"Post Malone, Swae Lee",Sunflower - Spider-Man: Into the Spider-Verse,Republic Records,1,119,365,9190602,Global
+129,spotify:track:53qkszfgztIvkFyF31GfdQ,Fleetwood Mac,Dreams - 2004 Remaster,Rhino/Warner Records,20,118,183,9179250,Global
+130,spotify:track:6pk6E0SZxILzfaAGFngxEs,Noah Kahan,Willing and Able,Mercury Records,95,131,6,9172931,Global
+131,spotify:track:7e4zDInS6tA2jwzphvs2Ay,"HUGEL, SOLTO (FR)",Jamaican (Bam Bam),MoBlack Records,27,114,35,9148435,Global
+132,spotify:track:5KTcGJKm4HgLhLt8Tc7EQ5,"Noah Kahan, The Hunger Games",Draw You Out - From The Hunger Games: Sunrise on the Reaping - The Album,Music Corporation of America,69,155,3,9101449,Global
+133,spotify:track:5b5cPscqVEMChvDqscVw26,Dua Lipa,Training Season,Warner Records,15,85,41,9097529,Global
+134,spotify:track:5B5eTk7DF8KVp1zpQoY1XY,Hoobastank,The Reason,Island Def Jam,129,129,7,9091931,Global
+135,spotify:track:30T1Q5lsYzCEKzifUWwFWM,ILLIT,You're Under Arrest,BELIFT LAB,81,105,5,9059866,Global
+136,spotify:track:2ImWVGyYTRMi64861WCCcq,Raim Laode,iqro',Raim Laode,123,143,22,9057627,Global
+137,spotify:track:1rIKgCH4H52lrvDcz50hS8,Zara Larsson,Lush Life,Epic/Record Company TEN,7,133,67,9013209,Global
+138,spotify:track:73scB4Q4fcOmnsBVZPmk32,KAROL G,Si Antes Te Hubiera Conocido,Bichota/Interscope Records,5,121,121,8956603,Global
+139,spotify:track:3GCdLUSnKSMJhs4Tj6CV3s,"Kendrick Lamar, SZA","All The Stars (with SZA) - From ""Black Panther: The Album""",Black Panther (TDE/DMG) PS,2,154,181,8937627,Global
+140,spotify:track:7eYzn1CuiJK6VvUhf8zA6k,RAYE,WHERE IS MY HUSBAND!,Human Re Sources,6,94,63,8858693,Global
+141,spotify:track:3QIoEi8Enr9uHffwInGIsC,Eagles,Please Come Home for Christmas - 2013 Remaster,Rhino/Elektra,26,-1,14,8811073,Global
+142,spotify:track:2nMeu6UenVvwUktBCpLMK9,Lana Del Rey,Young And Beautiful,Polydor Records,101,145,81,8806553,Global
+143,spotify:track:0gucTLf7trAf37Ua1uAyAu,Nirvana,Smells Like Teen Spirit,Geffen,73,98,185,8781602,Global
+144,spotify:track:3BovdzfaX4jb5KFQwoPfAw,Michael Jackson,Beat It,Epic,5,123,35,8774537,Global
+145,spotify:track:4Y3e4fEIH4lrk4AKlHXlCp,Chuck Berry,Run Rudolph Run,UME - Global Clearing House,27,-1,30,8744773,Global
+146,spotify:track:4kKdvXD0ez7jp1296JmAts,"Frank Sinatra, B. Swanson Quartet",Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet),Columbia/Legacy,19,-1,45,8743870,Global
+147,spotify:track:4HEOgBHRCExyYVeTyrXsnL,Frank Sinatra,Jingle Bells - Remastered 1999,Capitol Records,38,-1,22,8738367,Global
+148,spotify:track:550rQQCGkrTzvp4SfpOPzx,Pentatonix,Hallelujah,RCA Records Label,38,-1,20,8720144,Global
+149,spotify:track:7ne4VBA60CxGM75vw0EYad,Gracie Abrams,That’s So True,"Gracie Abrams, under exclusive license to Interscope Records",3,103,101,8719929,Global
+150,spotify:track:1XGmzt0PVuFgQYYnV2It7A,"Maroon 5, Wiz Khalifa",Payphone,Interscope Records*,61,140,132,8702360,Global
+151,spotify:track:5yvVYFDUpbnjcnRBgjwTzM,"Tame Impala, JENNIE",Dracula (with JENNIE),Columbia,8,116,42,8691806,Global
+152,spotify:track:7KA4W4McWYRpgf0fWsJZWB,"Tyler, The Creator, Kali Uchis",See You Again (feat. Kali Uchis),Columbia,16,117,190,8679540,Global
+153,spotify:track:0d28khcov6AiegSCpG5TuT,"Gorillaz, De La Soul",Feel Good Inc.,Parlophone UK,46,100,102,8678645,Global
+154,spotify:track:3B54sVLJ402zGa6Xm4YGNe,"French Montana, Swae Lee",Unforgettable,Bad Boy Entertainment/Epic Records,3,128,169,8594343,Global
+155,spotify:track:6czM6UMQD9qE5GAUp68oud,"Justin Bieber, Chance the Rapper",Confident,RBMG/Def Jam,9,139,57,8591627,Global
+156,spotify:track:0cTtcAijZMezfKNEAM2Wr6,"Sai Abhyankkar, Tippu, Arun Srinivasan","Veezha Veera (From ""O.M: Operation Mole"")",Divo Tv Private Limited,134,134,2,8591035,Global
+157,spotify:track:0Sm5KZ72No0IxfzkRj9myP,"Anuel AA, Blessd, Wisin",Instagram,"Real Hasta La Muerte, LLC",157,-1,1,8577182,Global
+158,spotify:track:4h3tY2zV4easaHEAbHVmgj,"Tove Lo, Grand Theft Auto VI",Blood In Your Eyes (from GTAVI: The Album),Atlantic Records,110,110,2,8515074,Global
+159,spotify:track:4fQVQKIiidREPI0MhFEuDn,Feist,My Moon My Man,Universal Music Division Decca Records France,80,87,3,8512467,Global
+160,spotify:track:6U7pLc5fR5ksO2Ljl7Bgjo,"Rey Quinto, Peso Pluma",ATRAVESAO,WEA Latina,160,-1,1,8503180,Global
+161,spotify:track:3gjHnylel3PTRpjS44ocqr,The Cranberries,Zombie - 2025 Remastered,Island Records,73,153,14,8490262,Global
+162,spotify:track:6hRRoMkDbP71W5qP2EuLGH,"Ed Sheeran, Elton John",Merry Christmas,Atlantic Records UK,23,-1,21,8484185,Global
+163,spotify:track:3hEfpBHxgieRLz4t3kLNEg,The 1975,About You,Dirty Hit,133,142,16,8483664,Global
+164,spotify:track:7jtQIBanIiJOMS6RyCx6jZ,Tom Odell,Another Love,ITNO/Columbia,15,191,283,8468047,Global
+165,spotify:track:1mea3bSkSGXuIRvnydlB5b,Coldplay,Viva La Vida,Parlophone UK,31,141,223,8459721,Global
+166,spotify:track:03dTMO4H8B2OSv5FmXtpON,Carly Rae Jepsen,Run Away With Me,Silent Records IGA,166,-1,1,8438447,Global
+167,spotify:track:1sVQuuvFDKu6vklPVeiUXT,Raim Laode,Dunia Yang Nanti,Raim Laode,74,167,19,8425634,Global
+168,spotify:track:7snQQk1zcKl8gZ92AnueZW,Guns N' Roses,Sweet Child O' Mine,Guns N Roses P&D,99,127,100,8404962,Global
+169,spotify:track:7tICCrK3CcyRFKza7yrR0z,sombr,Homewrecker,Warner Records,21,182,43,8383693,Global
+170,spotify:track:3QiAAp20rPC3dcAtKtMaqQ,Elvis Presley,Blue Christmas,RCA Victor,34,-1,38,8374896,Global
+171,spotify:track:0lYBSQXN6rCTvUZvg9S0lU,"DJ Snake, Justin Bieber",Let Me Love You,DJ Snake Def Jam,4,136,134,8365257,Global
+172,spotify:track:1zv3WFUbZ5vPxFq9I2jAU1,"Rihanna, Calvin Harris",We Found Love,Def Jam Recordings,59,157,146,8338371,Global
+173,spotify:track:4vTsKN15Kqo3Geo9r7FhAN,"HUGEL, Ultra Naté",Movin' To The Sun,Make The Girls Dance Records,52,126,20,8314317,Global
+174,spotify:track:22NHkFYbgxB2Zirj29Gbp8,Steve Lacy,oh yeah?,L-M Records/RCA Records,23,130,17,8306343,Global
+175,spotify:track:2QihEF7BIfPCJjkB0c4Rrv,STELLA LEFTY,Boston,Atlantic Outpost,86,135,23,8297705,Global
+176,spotify:track:5TFD2bmFKGhoCRbX61nXY5,Bad Bunny,NUEVAYoL,Rimas Entertainment LLC.,3,-1,94,8291077,Global
+177,spotify:track:2tpWsVSb9UEmDRxAl1zhX1,OneRepublic,Counting Stars,Mosley / Interscope,76,132,292,8283352,Global
+178,spotify:track:4Dvkj6JhhA12EX05fT7y2e,Harry Styles,As It Was,Columbia,1,146,237,8283019,Global
+179,spotify:track:1CPZ5BxNNd0n0nF4Orb9JS,"HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",Golden,K-Pop Demon Hunters,1,150,76,8249993,Global
+180,spotify:track:0VjIjW4GlUZAMYd2vXMi3b,The Weeknd,Blinding Lights,Republic Records,1,122,366,8239958,Global
+181,spotify:track:0ll8uFnc0nANY35E0Lfxvg,Keane,Somewhere Only We Know,Universal-Island Records Ltd.,71,192,210,8231903,Global
+182,spotify:track:7BKLCZ1jbUBVqRi2FVlTVw,"The Chainsmokers, Halsey",Closer,Disruptor Records/Columbia,2,166,269,8208736,Global
+183,spotify:track:1LzNfuep1bnAUR9skqdHCK,Mazzy Star,Fade Into You,Capitol Records,96,194,17,8146066,Global
+184,spotify:track:3XsaSIPWvM61RIFfeb0BBR,"Bing Crosby, Ken Darby Singers, John Scott Trotter & His Orchestra",White Christmas - 1947 Version,Geffen,25,-1,42,8139837,Global
+185,spotify:track:0tgVpDi06FyKpA1z0VMD4v,Ed Sheeran,Perfect,Atlantic Records UK,4,160,476,8085952,Global
+186,spotify:track:0pOZYYEJawmTAPtkzYKSa2,Katy Perry,Legendary Lovers,Capitol Records (CAP),148,161,12,8070915,Global
+187,spotify:track:76FZM38RC8XaAjJ77CVTNe,Ariana Grande,Into You,Universal Records,82,165,44,8063663,Global
+188,spotify:track:4xoY4lZNoTjEuHsSmhgF1G,"eńau, Ari Lesmana",Sesi Potret,Firefly Records,24,168,28,8054774,Global
+189,spotify:track:11hcBLPtbMp4aQI6zGQLub,Taylor Swift,Patient Zero,Taylor Swift,1,164,10,8047238,Global
+190,spotify:track:3nqqDo8CcCLke3ZoTgiOKf,The Script,The Man Who Can't Be Moved,Phonogenic,95,137,55,8042004,Global
+191,spotify:track:2ENexcMEMsYk0rVJigVD3i,Rihanna,Only Girl (In The World),Def Jam Recordings,98,159,58,8038662,Global
+192,spotify:track:6DH13QYXK7lKkYHSU88N48,Daniel Caesar,Who Knows,Republic Records,58,196,36,8011580,Global
+193,spotify:track:6S1w1u1J8fldyPXuje4AGw,Anuel AA,Bichote,"Real Hasta La Muerte, LLC",193,-1,1,7996539,Global
+194,spotify:track:1Jo0Zg7XlrA6z0mFTZVdkn,Rihanna,Don't Stop The Music,Def Jam Recordings,60,112,58,7975618,Global
+195,spotify:track:1YHEv0Afxh1TqrnuWtBENJ,"MC Jvila, Menor MC, DJ Dael, G.A, DJ JOÃO PEREIRA, Galdino, Honaiser",Geme Baixo,WM Brazil,195,-1,1,7973636,Global
+196,spotify:track:4B4Q7zfd0aHcuhQBfCRnH5,BTS,NORMAL,BIGHIT MUSIC,6,186,34,7949748,Global
+197,spotify:track:1uvyZBs4IZYRebHIB1747m,Prince,Purple Rain,Warner Records,36,144,22,7918252,Global
+198,spotify:track:4rF8NUKPApmyBW9BuMTNng,Linkin Park,Numb,Warner Records,24,149,139,7914561,Global
+199,spotify:track:2YiCMmONQcoMPX2bV1LxE0,Tears For Fears,Everybody Wants To Rule The World,UMC (Universal Music Catalogue),51,177,176,7908700,Global
+200,spotify:track:0UHB9METy4VCXNgkcGqHqS,Rihanna,Kiss It Better,Roc Nation / Rihanna,100,152,25,7890509,Global
+1,spotify:track:2j0mQg77Ivev2aIksyiiqc,Ayumu Imazu,結び,Universal Music LLC,1,2,9,2550463,JP
+2,spotify:track:4GvJskA0Jn4NorP2YWxuaf,Vaundy,しわあわせ,SDR Inc.,1,1,40,2439713,JP
+3,spotify:track:7L1UsUbSqowTKwrgT0v8AS,"EBiDAN (恵比寿学園男子部), chotokkyu, M!LK, GNJB, SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx, Lienel",Yes! 東京,SDR Inc.,1,3,22,2313852,JP
+4,spotify:track:35MeePbBnryubkVG0v8GbI,back number,ブルーアンバー,Universal Music LLC,3,4,84,1923107,JP
+5,spotify:track:3QIAwtEEDOrv0g5NKCGrXZ,back number,花束,Universal Music LLC,2,5,376,1687142,JP
+6,spotify:track:30T1Q5lsYzCEKzifUWwFWM,ILLIT,You're Under Arrest,BELIFT LAB,6,6,6,1657034,JP
+7,spotify:track:3hBAYbAECEix9raaTq8S3H,back number,ヒロイン,Universal Music LLC,4,7,260,1541071,JP
+8,spotify:track:5P8ZvBQoCrujjNcLAxO3Su,back number,クリスマスソング,Universal Music LLC,2,10,272,1539359,JP
+9,spotify:track:1D5L58KLBbceOynTP4DQnY,ILLIT,It's Me,BELIFT LAB,5,11,31,1517134,JP
+10,spotify:track:76lukrvGiAM7GBcjE4Gx4h,Macaroni Empitsu,運命さがし,TOY'S FACTORY,4,8,12,1478618,JP
+11,spotify:track:2kcc5rt7nTT99Rjr7BBVP5,Mrs. GREEN APPLE,Brand New,Universal Music LLC,1,13,21,1406809,JP
+12,spotify:track:4GqO80eGXA542oTvlYv4LS,back number,ハッピーエンド,Universal Music LLC,8,12,331,1382469,JP
+13,spotify:track:0vDqNzQqEhl7boeRS3Joli,M!LK,Sukisugite METSU!,Colourful Records,2,17,56,1320445,JP
+14,spotify:track:2jdbZGFp8KVTuk0YxDNL4l,back number,高嶺の花子さん,Universal Music LLC,2,9,405,1284759,JP
+15,spotify:track:3RvdkNMcSy71m0aT6UF9Uf,back number,水平線,Universal Music LLC,1,14,277,1279117,JP
+16,spotify:track:21VsLvoE7elUmJZLSawaMh,Mrs. GREEN APPLE,ライラック,Universal Music LLC,1,16,138,1274785,JP
+17,spotify:track:5u9rjyUgfIJXRk0RHKQ2GK,M!LK,That's!Chojo,Colourful Records,7,22,6,1250819,JP
+18,spotify:track:7HNGIBi7xkcN1YGyhdjPkA,"YAO, Awich, CHICO CARLITO, ONE OK ROCK, Paledusk","FOR OKINAWA (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",YAO,5,18,13,1231428,JP
+19,spotify:track:1LDxe7AgJ7DRYdV012EmyR,back number,日曜日,Universal Music LLC,15,15,46,1227797,JP
+20,spotify:track:7f9DsQEsIoeTwKxV6shsom,back number,恋,Universal Music LLC,18,20,209,1216426,JP
+21,spotify:track:3YML5IHoqWbw9c9vJJvrvM,Mrs. GREEN APPLE,Soranji,Universal Music LLC,7,21,215,1191757,JP
+22,spotify:track:1sIIlVrnPhrvmTrHtzM7tV,"Mrs. GREEN APPLE, Sonoko Inoue",点描の唄,Universal Music LLC,6,19,394,1181769,JP
+23,spotify:track:4FMz2RFrbDGzJO7K4D0vS3,back number,HAPPY BIRTHDAY,Universal Music LLC,13,25,321,1180461,JP
+24,spotify:track:7ikOwlVju9HYUKthPiNHwr,Mrs. GREEN APPLE,ダーリン,Universal Music LLC,2,23,98,1157201,JP
+25,spotify:track:7KNY1e9x1MDvpBAmIAN3tz,BE:FIRST,夢中,B-ME,5,31,84,1144020,JP
+26,spotify:track:5RbMlPFL4gVyEHW2lEOuzG,Sukima Switch,奏(かなで),Universal Music LLC,22,29,328,1117806,JP
+27,spotify:track:2cKiHG16JBiqHdi7Llq0r7,Aimyon,Marigold,WM Japan,1,34,437,1102378,JP
+28,spotify:track:1YVuXOCjN1GkGYqZ8RCcF3,back number,幸せ,Universal Music LLC,20,27,87,1101303,JP
+29,spotify:track:1F1hibBCtNeObRMmEMLHNh,M!LK,Bakuretsu Aishiteru,Colourful Records,1,30,43,1080749,JP
+30,spotify:track:59eluCMn0XbOWqeWQ91FTM,Aimyon,君はロックを聴かない,WM Japan,2,28,461,1067937,JP
+31,spotify:track:6RWQ0enEtrtUE0zVNdpUcw,Mrs. GREEN APPLE,lulu.,Universal Music LLC,1,36,47,1060774,JP
+32,spotify:track:6SMUXzvpo1dGg1N7QaMjvy,"Kvi Baba, KREVA",BPM (feat. KREVA),Toy's Factory,18,24,32,1058660,JP
+33,spotify:track:7hIfpcdUZcyCKHYy8gp49E,back number,瞬き,Universal Music LLC,32,32,178,1035005,JP
+34,spotify:track:7CmWXD3w1xOO53AAO4LRVQ,Superfly,愛をこめて花束を,WM Japan,6,35,331,1025675,JP
+35,spotify:track:0k4KaqElLVjdR6sVHPTS6h,back number,君の恋人になったら,Universal Music LLC,22,33,131,1016414,JP
+36,spotify:track:7dTW21YAJxnAOiUh7Rtu9S,Vaundy,Kaiju no Hanauta,SDR Inc.,1,26,314,1005745,JP
+37,spotify:track:5P3Nmg0jSYfrSKoYonTGan,Mrs. GREEN APPLE,共犯,Universal Music LLC,6,37,10,1004776,JP
+38,spotify:track:59hVbgr8rfYkDbHfr8RcGI,Kenshi Yonezu,IRIS OUT,Sony Music Labels Inc.,1,38,64,987800,JP
+39,spotify:track:2Y0PeypB8lMAZo4cbpqUpZ,SixTONES,Closer,Sony Music Labels Inc.,39,-1,1,980294,JP
+40,spotify:track:1ihCiJaXRl4f6Sy4LJov5z,SPITZ,チェリー,Universal Music LLC,28,43,416,969867,JP
+41,spotify:track:2SihT7AVMiI2VtaAyVIcnO,Macaroni Empitsu,恋人ごっこ,TALTO,36,42,341,953680,JP
+42,spotify:track:0teqQ0PYqVDyyXJuPOyMhu,Mrs. GREEN APPLE,ケセラセラ,Universal Music LLC,3,45,189,935668,JP
+43,spotify:track:4oyisOTxuisbiXkAvfbrlr,OFFICIAL HIGE DANDISM,Pretender,PONY CANYON INC.,1,50,398,935664,JP
+44,spotify:track:3o9jxRsczWG6Juy1KTDNuG,Number_i,BUGS LIFE,Atlantic Records,13,44,21,932874,JP
+45,spotify:track:6hnk0Fesq9JOhWpck8HJsj,HANA,Blue Jeans,Sony Music Labels Inc.,1,46,73,929194,JP
+46,spotify:track:5BC6kr6etk2Y9J62AyI4i3,Mrs. GREEN APPLE,青と夏,Universal Music LLC,2,40,438,920496,JP
+47,spotify:track:0Xn30nT5EKFPsWvpiJ2Iav,back number,オールドファッション,Universal Music LLC,39,41,254,915697,JP
+48,spotify:track:5PvLNQRNRj61y3CU4SFIY4,"A2O LITE, A2O",NEON,"Genie Music Corporation, STONE MUSIC",9,39,7,908895,JP
+49,spotify:track:3L7ISJTvKx56uhsF28aJ4p,Fujii Kaze,Kirari,Universal Music LLC,4,51,292,896047,JP
+50,spotify:track:0N8Xztr4pBHJ7V0moJWhbO,Aimyon,愛を伝えたいだとか,WM Japan,4,48,357,823663,JP
+51,spotify:track:4Jv7U0JJpbQnOrjtDwDZTZ,Aimyon,Naked Heart,WM Japan,3,53,338,786611,JP
+52,spotify:track:3Ez9uxIM4nwbAZRAdJvBxS,Fujii Kaze,満ちてゆく,Universal Music LLC,3,57,140,758548,JP
+53,spotify:track:1ZQwDMEIBQaKGP6mpElU4i,BE:FIRST,NOW U KNOW,B-ME,43,49,5,712404,JP
+54,spotify:track:0tnhoHUrHfcLi9hPknUFZ4,Mrs. GREEN APPLE,僕のこと,Universal Music LLC,15,55,399,683976,JP
+55,spotify:track:2wNsXxFKjKfiffzEK1RHqs,HANA,Slidin,Sony Music Labels Inc.,33,47,5,678362,JP
+56,spotify:track:6vg9UGXRVL4YKNVqVMmOKF,RADWIMPS,Seikai,voque ting,39,52,61,666678,JP
+57,spotify:track:63gCdrDtZlt1PMIGrzYEqt,BESTie,Love Options,HNS HQ,57,59,5,666619,JP
+58,spotify:track:5W7Y92LB4jWvu9NeEQ0GZl,Macaroni Empitsu,なんでもないよ、,Toy's Factory,1,58,265,662740,JP
+59,spotify:track:4kPlQKwtPrnqLgrmmKFSlA,Yuuri,ドライフラワー,Sony Music Labels Inc.,1,65,318,654928,JP
+60,spotify:track:172fMG26G2OoEzzg0wn26r,King Gnu,白日,Sony Music Labels Inc.,2,63,405,646075,JP
+61,spotify:track:5U4PgFWzfzY7VEg9Ck4ziF,Fujii Kaze,Garden,Universal Music LLC,10,61,188,644975,JP
+62,spotify:track:7IxaMPg9lL86fszI8oHZgr,TOMORROW X TOGETHER,Angel Bite,Republic Records - TXT,60,60,2,643692,JP
+63,spotify:track:2kqQLoY7D6FUe5JFIy01Dm,BE:FIRST,Missing,B-ME,8,78,23,639659,JP
+64,spotify:track:6hlYmR30RGaHIz4UlVOG2U,back number,どうしてもどうしても,Universal Music LLC,31,70,49,638726,JP
+65,spotify:track:1oNeSCt0CMekCyyLo06kFs,Aimyon,Harunohi,WM Japan,5,68,341,626819,JP
+66,spotify:track:3wJHCry960drNlAUGrJLmz,Yorushika,ただ君に晴れ,U&R records,6,87,397,626467,JP
+67,spotify:track:4BzPdBaXLPzjn3jW2GZCJg,OFFICIAL HIGE DANDISM,Subtitle,IRORI Records,1,64,217,626399,JP
+68,spotify:track:7ztdl6cnbJgHRdMkKldkts,GReeeeN,キセキ,Universal Music LLC,21,67,417,622640,JP
+69,spotify:track:0sZJ7goWjAmHxNcoV3oRay,M!LK,Toki Koete Universe,Colourful Records,7,74,13,604535,JP
+70,spotify:track:0bYg9bo50gSsH3LtXe2SQn,Mariah Carey,All I Want for Christmas Is You,Columbia,1,110,59,599698,JP
+71,spotify:track:6qB3lZIfnDC8TE2245NDtO,sakanaction,夜の踊り子,Victor,1,66,36,589354,JP
+72,spotify:track:3oYD2O31b05fILFpv0AXRI,SUDA MASAKI,さよならエレジー,Sony Music Labels Inc.,1,91,411,583365,JP
+73,spotify:track:3920QegiL2PHmaYYBVwexC,HANA,ROSE,Sony Music Labels Inc.,2,79,88,579301,JP
+74,spotify:track:31yv1hR9gw1WSEmtqsaZbD,Hikaru Utada,花束を君に,Universal Music LLC,11,56,123,578094,JP
+75,spotify:track:278JqkBGkjDovOYAwE8TW7,OFFICIAL HIGE DANDISM,115 million kilometer film,LASTRUM,6,62,396,574849,JP
+76,spotify:track:1DkRsJu6pgBkyt016HlPdZ,#NAME?,恋、はじめました。,Sony Music Labels Inc.,33,85,17,574355,JP
+77,spotify:track:7uSLJCDetmdm3tQcoYLyty,Fujii Kaze,Tabiji,Universal Music LLC,62,71,133,570177,JP
+78,spotify:track:6sElEqOIGENWjpxGFeo5ct,Novelbright,ツキミソウ,Universal Music LLC,51,81,271,567813,JP
+79,spotify:track:70kkcyjSpxTaS9pnOE5Jlk,BE:FIRST,Dance on Christmas,B-ME,79,-1,1,567746,JP
+80,spotify:track:1VHL1PIkhDwWbFc65xHwOr,Novelbright,愛とか恋とか,Universal Music LLC,7,90,242,564325,JP
+81,spotify:track:39HrUxcvKF3jtLz7fUDWXc,Hikaru Utada,First Love,Universal Music LLC,16,95,234,561795,JP
+82,spotify:track:04TshWXkhV1qkqHzf31Hn6,Kenshi Yonezu,Lemon,Sony Music Labels Inc.,5,98,328,560928,JP
+83,spotify:track:2XS2jEncSJsetNZdVtlpeo,#NAME?,とくべチュ、して,Sony Music Labels Inc.,37,82,84,559389,JP
+84,spotify:track:2UdvMWk0Z83lMJPbawy2Sm,Macaroni Empitsu,ブルーベリー・ナイツ,TALTO,65,75,339,558441,JP
+85,spotify:track:4fC2xiWUeb8MoHfKgUuNoN,SPITZ,Unknown Thread,Universal Music LLC,11,132,17,558113,JP
+86,spotify:track:6PXk100Wk2eFS94uoS0Umj,OFFICIAL HIGE DANDISM,Koi No Mae Narae,LASTRUM,63,69,17,554609,JP
+87,spotify:track:0CeyAPE5CjL749WIjveUAc,SixTONES,マイオンリー,Sony Music Labels Inc.,15,92,21,553708,JP
+88,spotify:track:23rcMbTChRPIwtCycyb3E4,XG,DEPENDS,XGALX,54,80,4,552163,JP
+89,spotify:track:0JTVR2cwtb41OVDWZJenvC,Mrs. GREEN APPLE,シンデレラ,Universal Music LLC,22,54,10,551368,JP
+90,spotify:track:2zxK14g3shGRbgjUmKaj2x,CHANMINA,SAD SONG,WM Japan,10,116,97,548809,JP
+91,spotify:track:1HdqMIGjLm8wkL4vWDcFPm,RADWIMPS,Sparkle - Original Version,"voque ting co., ltd.",57,86,13,544773,JP
+92,spotify:track:6FhWelfRDMFZRtFUU6SIdC,sakanaction,Kaiju,NF Records,1,93,94,543388,JP
+93,spotify:track:1aKvZDoLGkNMxoRYgkckZG,ILLIT,Magnetic,BELIFT LAB,2,108,132,539893,JP
+94,spotify:track:014Dp0tBp4d9uuFAvH1mlc,back number,怪盗,Universal Music LLC,10,103,289,539784,JP
+95,spotify:track:45YBVp6zMwQZRbUDcPzmMB,Kenshi Yonezu,アイネクライネ,Universal Music LLC,61,84,228,538277,JP
+96,spotify:track:4CRqeGDZZ9IgvrfkAnbv57,Fujii Kaze,花,Universal Music LLC,7,101,160,533678,JP
+97,spotify:track:5zVK7UN0rW7aMCSqX3vYXy,M!LK,IDOLPOWER,Colourful Records,18,83,32,532104,JP
+98,spotify:track:23NPPhiLqHywaExkaEey8l,back number,わたがし,Universal Music LLC,54,89,42,524849,JP
+99,spotify:track:7iXHLtPosbHvglVSJ4rxLq,GReeeeN,愛唄,Universal Music LLC,6,134,387,524819,JP
+100,spotify:track:2vOAHp8PBBFYqvQUWSoITY,Mrs. GREEN APPLE,インフェルノ,Universal Music LLC,16,104,385,520376,JP
+101,spotify:track:7qiZfU4dY1lWllzX7mPBI3,Ed Sheeran,Shape of You,Atlantic Records UK,1,97,483,517156,JP
+102,spotify:track:4IfrM44LofE9bSs6TDZS49,Tani Yuuki,W / X / Y,Valley Records,1,124,258,516870,JP
+103,spotify:track:1oFqKeepmT5S8BCGqJl7Ar,AiNA THE END,革命道中 - On The Way,avex trax,4,96,74,514897,JP
+104,spotify:track:5gjAdhfzftzFR7sriEYUCt,Saucy Dog,Itsuka,Universal Music LLC,51,73,324,514426,JP
+105,spotify:track:7tI8dRuH2Yc6RuoTjxo4dU,Jimin,Who,BIGHIT MUSIC,1,88,124,506680,JP
+106,spotify:track:0BYa5V0RyOYthDeCMUBJQZ,RADWIMPS,me me she,Universal Music LLC,54,113,95,505660,JP
+107,spotify:track:3Ztjw8utVpcrzms1RrsJvR,Sukima Switch,全力少年,Universal Music LLC,70,72,227,505374,JP
+108,spotify:track:77lmDcPPyY6kK907gdgC6i,Mr.Children,HANABI,TOY'S FACTORY,1,76,336,504159,JP
+109,spotify:track:4JK1kDUdH9RTBQrrSO1QfR,Yuuri,ベテルギウス,Sony Music Labels Inc.,1,77,265,501807,JP
+110,spotify:track:6ggjkwPk8ghOR5Pu5rTRH6,Number_i,3XL,TBD/A,5,106,45,500806,JP
+111,spotify:track:5Ij88F5dK7yib1RoNA8wGV,Kenshi Yonezu,烏 - Raven,Sony Music Labels Inc.,1,99,25,499325,JP
+112,spotify:track:4a48lWUd64bZgHUDx0GZlj,sakanaction,新宝島,NF Records,4,135,236,498469,JP
+113,spotify:track:5Ak1F5nGzM4KRhE0H1Q3CP,Omoinotake,幾億光年,Sony Music Labels Inc.,2,94,149,496165,JP
+114,spotify:track:65X2koe1LhDgQmRkNdJFv9,King Gnu,AIZO,Sony Music Labels Inc.,2,114,47,492337,JP
+115,spotify:track:0lizgQ7Qw35od7CYaoMBZb,Ariana Grande,Santa Tell Me,Universal Records,3,174,44,491045,JP
+116,spotify:track:6AncLCxf4U7ivJEaqih9zA,Vaundy,Fukakoryoku,SDR Inc.,20,100,335,489418,JP
+117,spotify:track:5LclntckGFFGFUVGJk9Z4x,back number,新しい恋人達に,Universal Music LLC,3,142,93,483424,JP
+118,spotify:track:34YVCoqIm08nbsxFSPL0Uh,CORTIS,REDRED,Republic Records – CORTIS,93,149,25,480157,JP
+119,spotify:track:4oE7MyJhqSD3BaHRpNs8Nl,"Kenshi Yonezu, Hikaru Utada",JANE DOE,Sony Music Labels Inc.,2,117,63,479284,JP
+120,spotify:track:1TZjEATJpF5LaVL7oJHDMn,ONE OK ROCK,Wherever you are,Universal Music LLC,5,119,396,476553,JP
+121,spotify:track:5aDgM8rYPT15CqjkN1EIKq,CHANMINA,Never Grow Up,WM Japan,37,127,243,472927,JP
+122,spotify:track:7hORRB8tJcRsi9aK0D0LGc,Number_i,REBON,Atlantic Records,40,120,10,471659,JP
+123,spotify:track:4zFFLQwm2zzQg8bcg9dald,RADWIMPS,Yuzutsu,voque ting,40,109,9,466381,JP
+124,spotify:track:45Us1IGeAiIRmj3bKWaAkH,Number_i,DIGITAL GIRL,Atlantic Records,31,122,10,465388,JP
+125,spotify:track:1uHEe6zPKmGkpgBQjlOSAx,OFFICIAL HIGE DANDISM,I Love...,IRORI Records,1,112,350,465199,JP
+126,spotify:track:13wb8SUYuzGW4fRRDi2nlL,M!LK,You!Joy!Parade!,Colourful Records,20,123,20,463182,JP
+127,spotify:track:4GgI6ESeHw4SPqicVY3HPV,Macaroni Empitsu,愛のレンタル,TALTO,68,111,30,462572,JP
+128,spotify:track:0sVnyL71jTOuMt9TZ59bws,SPITZ,ロビンソン,Universal Music LLC,38,118,329,462547,JP
+129,spotify:track:7hDX39mc6Uf6zp8RXYUQ6d,Vaundy,napori,SDR Inc.,18,105,311,462451,JP
+130,spotify:track:1SQiB9KEx06RbXuGmqCLuc,Keisuke Kuwata,Shiroi Koibitotachi [2022 Remaster],TAISHITA,33,139,33,459415,JP
+131,spotify:track:0V2axJ946WH1vt9t5SGMLV,AI,Story,Universal Music LLC,19,115,230,457656,JP
+132,spotify:track:075HUD50Nuea3rNaABIsNZ,tuki.,晩餐歌 - Bansanka,月面着陸計画,2,107,166,455599,JP
+133,spotify:track:0b7IBgZjedM53ufZV4f4CL,SPITZ,楓,Universal Music LLC,36,143,196,451420,JP
+134,spotify:track:4i115Ijs5MbfNBYpNsM0Sq,BIGBANG,GiiiRIP,YG Entertainment,134,-1,1,451391,JP
+135,spotify:track:4xNvQ8WlKXs8k8z5acCSoQ,back number,アップルパイ,Universal Music LLC,135,200,2,450772,JP
+136,spotify:track:21UVLrJ0yuJ6CGeElXMG0C,yangskinny,Setsugekka,Speedstar,34,129,47,446567,JP
+137,spotify:track:2IL2asrtx7XM1y8fu2RMnR,Da-iCE,CITRUS,avex trax,9,172,273,446251,JP
+138,spotify:track:6H0PLsSYMzDOqhLgyOlzIj,Kenshi Yonezu,感電,Sony Music Labels Inc.,2,126,275,444784,JP
+139,spotify:track:34ayWAUrQcrjlKZOJAzqke,back number,アイラブユー,Universal Music LLC,12,128,191,439750,JP
+140,spotify:track:7tGDXCPLpAScEwmqab9YZd,Novelbright,Walking with you,Emperor Mode,14,125,336,439134,JP
+141,spotify:track:3TpD7kfsRSbXYzYvug4yey,back number,チェックのワンピース,Universal Music LLC,79,131,51,437319,JP
+142,spotify:track:56Cdqx7BdhEsUUMctdORvU,Takaya Kawasaki,君の為のキミノウタ,Warner Music D.N.A.,91,178,60,434372,JP
+143,spotify:track:3P2aSkjcbUYbcYr13EFE8n,SPITZ,空も飛べるはず,Universal Music LLC,71,173,214,434310,JP
+144,spotify:track:3awymLmIrvn9lkJeFpmRSf,HIRAIDAI,また逢う日まで,avex trax,75,137,156,431429,JP
+145,spotify:track:1DDzoKgiAZQQLqIo35mwi9,Da-iCE,うららか,avex trax,77,194,6,431383,JP
+146,spotify:track:23atyJacJVHvB9RHBNhr35,MONGOL800,小さな恋のうた,TISSUE FREAK RECORDS,7,130,444,429984,JP
+147,spotify:track:0LVSKHdywfPI3d1ZP5C723,Stray Kids,SUIATSU,Sony Music Labels Inc.,115,179,4,429262,JP
+148,spotify:track:1rr2DJOxV0sHXeUXCAz1yf,Yorushika,春泥棒,Universal Music LLC,53,185,243,428623,JP
+149,spotify:track:5pN2AyWwjzwRoI7gukEVNd,Kenshi Yonezu,さよーならまたいつか！- Sayonara,Sony Music Labels Inc.,5,141,134,427629,JP
+150,spotify:track:55Ww4Pa1iIQMhh0MLMetjo,SUDA MASAKI,まちがいさがし,Sony Music Labels Inc.,3,189,211,426892,JP
+151,spotify:track:4ZIr1NSxVihtHcD6EnG65f,Saucy Dog,Cinderella Boy,Universal Music LLC,2,166,268,425434,JP
+152,spotify:track:4ECgL11icHnXzZ3RjTaoxJ,shytaupe,room,shytaupe records,137,147,11,425081,JP
+153,spotify:track:2tymuyImEjfqVCearVpYCf,King Gnu,逆夢,Sony Music Labels Inc.,1,162,136,425013,JP
+154,spotify:track:1zd35Y44Blc1CwwVbW3Qnk,YOASOBI,群青,YOASOBI,6,177,298,420326,JP
+155,spotify:track:5okAqlWhkOADHjd61PKslW,Aimyon,Figure,WM Japan,99,102,13,418127,JP
+156,spotify:track:57zS3lPil2VxdlBLXHu8l2,Mrs. GREEN APPLE,クスシキ,Universal Music LLC,1,145,87,416816,JP
+157,spotify:track:1H3qOzheTPhE7aVvJOWfvA,SPITZ,美しい鰭,Universal Music LLC,2,154,188,412200,JP
+158,spotify:track:7M0dIdZWN1FDcveRdoOzbZ,Yuuri,ビリミリオン,Sony Music Labels Inc.,5,133,175,412197,JP
+159,spotify:track:0jj4mLjwYcos3PPzjQwVzh,M!LK,E Jan,Colourful Records,61,163,50,411403,JP
+160,spotify:track:5I6JLJqnZICLvPebTj2YCm,ARASHI,Love So Sweet,Storm Labels Inc.,3,148,131,409479,JP
+161,spotify:track:1WutVejYvP7220sofj3xId,back number,僕は君の事が好きだけど君は僕を別に好きじゃないみたい,Universal Music LLC,122,136,59,408965,JP
+162,spotify:track:04e72JtsOIIlHUQ7CvWwvX,Vaundy,Tokyo Flash,SDR Inc.,80,155,224,406590,JP
+163,spotify:track:5W6WrZ3j9MhMptF6NWd0HK,OFFICIAL HIGE DANDISM,Shukumei,PONY CANYON INC.,2,175,193,406584,JP
+164,spotify:track:6kFIakexzgsZwsfWDmb36o,Yorushika,晴る,Universal Music LLC,8,121,143,406513,JP
+165,spotify:track:6eEGYbD3L0QtmcOetoNp2I,OFFICIAL HIGE DANDISM,Evergreen,IRORI Records,165,-1,1,406301,JP
+166,spotify:track:2BfzhBl79bcPOHHXAXJkTY,CHANMINA,Harenchi,WM Japan,19,176,127,405920,JP
+167,spotify:track:7LsVUX6kePVHSohmWmAwaO,SEKAI NO OWARI,silent,Universal Music LLC,5,-1,84,405470,JP
+168,spotify:track:6IO5nn84TKArsi3cjpIqaD,Ryokuoushoku Shakai,Mela!,Sony Music Labels Inc.,22,164,330,405042,JP
+169,spotify:track:2fQMCSu4kT2sgml5YuUtrf,Mrs. GREEN APPLE,本と彗星,Universal Music LLC,43,-1,8,404585,JP
+170,spotify:track:2iXZA6Ecf9AZHw92tZBNLv,SOUTHERN ALL STARS,TSUNAMI,TAISHITA,78,184,65,404310,JP
+171,spotify:track:3PK5ERLCyMuQ5Cb89GbZVL,Takaya Kawasaki,魔法の絨毯,Warner Music D.N.A.,13,140,254,404271,JP
+172,spotify:track:6II2hXGYMd9cTZWshcPUf8,SG,"Us, again",SUPERGENIUS Entertainment,69,190,115,400935,JP
+173,spotify:track:6QFCMUUq1T2Vf5sFUXcuQ7,"Justin Bieber, Nicki Minaj",Beauty And A Beat,RBMG/Def Jam,67,151,29,399872,JP
+174,spotify:track:6sIx7Cn37DGEhjy9hBP8Gx,DISH//,猫,Sony Music Labels Inc.,18,180,214,399805,JP
+175,spotify:track:1mWN1USPKg632qQXG9sfDL,Sheena Ringo,丸ノ内サディスティック,Universal Music LLC,41,168,228,399483,JP
+176,spotify:track:5j7ixaLeGTGSv4DzKs0pCM,Yorushika,だから僕は音楽を辞めた,U&R records,51,-1,278,396616,JP
+177,spotify:track:49DUifaclCSbxQa1upNXuO,Aimyon,ai no hana,WM Japan,11,-1,111,396400,JP
+178,spotify:track:6MkbBtxdVggObSGnqB8miZ,Aimyon,Heart,WM Japan,10,-1,86,395248,JP
+179,spotify:track:5NAtMtiyKLZFNDFHAtDrXj,RADWIMPS,Last Virgin,EMI Records,157,157,12,395042,JP
+180,spotify:track:7facNrW6VRW8s3ICZ8G1uW,SEKAI NO OWARI,RPG,TOY'S FACTORY,137,195,41,394245,JP
+181,spotify:track:2FRnf9qhLbvw8fu4IBXx78,Wham!,Last Christmas,Epic,5,-1,39,393914,JP
+182,spotify:track:6kKvmT4i0Dercz6f3kftg3,Aimyon,Let the Night,WM Japan,1,146,227,393576,JP
+183,spotify:track:2WpgKrUoWaZHQLTgT6aZBF,DREAMS COME TRUE,大阪LOVER,Universal Music LLC,92,138,93,392777,JP
+184,spotify:track:22aZD7yaGYfhgCYazL4nbc,"HY, Takanori Nishikawa",366日,Universal Music LLC,7,193,246,392032,JP
+185,spotify:track:1jonTMQX0g0VLgcw3Sn2LW,Remioromen,Konayuki,OORONG-SHA,97,188,30,389788,JP
+186,spotify:track:3TplgwQZg91VTrAu5pK9lq,Saucy Dog,Mahou Ga Toketara,Universal Music LLC,87,158,32,389265,JP
+187,spotify:track:3A0VFRUxhqpJeOxo0rklqC,Ketsumeishi,友よ 〜 この先もずっと・・・,avex trax,117,-1,77,386849,JP
+188,spotify:track:30F0aAsXuyMVcGYD1He7Zx,JO1,IGNITE,LAPONE ENTERTAINMENT,137,144,4,386773,JP
+189,spotify:track:4g066xFUp3cTUuTfOCPytT,Remioromen,Sangatsu Kokonoka,OORONG-SHA,15,181,62,386224,JP
+190,spotify:track:3yCVsL9xnnnhtOQ1CfPD7W,Hikaru Utada,あなた,Sony Music Labels Inc.,90,167,32,385496,JP
+191,spotify:track:4J8JcQBWtKRpFC2ck4W0Fw,timelesz,本当のことを言うと,Over The Top,191,-1,1,385053,JP
+192,spotify:track:6YGXfo3seXKt7rm7YDb9ne,Snow Man,カリスマックス,MENT RECORDING,12,153,67,382216,JP
+193,spotify:track:54TCi06LKnlO2NeSrdouQU,KOBUKURO,蕾(つぼみ),WM Japan,117,186,47,381270,JP
+194,spotify:track:6iltt0n1DkQ0AtCcwxXNZJ,King & Prince,Theater,Universal Music LLC,9,-1,47,380837,JP
+195,spotify:track:3e0Td8QexmD5l3DJzXbbcC,Vaundy,Tokimeki,SDR Inc.,51,160,163,380713,JP
+196,spotify:track:6p2pU9ifdZDgZGObiVcETS,Mrs. GREEN APPLE,GOOD DAY,Universal Music LLC,8,187,60,380394,JP
+197,spotify:track:6glcoO077gTGhgdVI9X5wA,Macaroni Empitsu,ミスター・ブルースカイ,TALTO,87,161,73,378954,JP
+198,spotify:track:55UDXtbNJBAdTdUdbRu8T3,ATEEZ,BAD,KQ Entertainment,55,198,20,378907,JP
+199,spotify:track:6DCc1MCY8fjkDPR9pMtJaN,IVE,Looks Can Kill,Starship Entertainment,63,159,6,378615,JP
+200,spotify:track:0o9zmvc5f3EFApU52PPIyW,Fujii Kaze,Shinunoga E-Wa,Universal Music LLC,7,182,85,376289,JP
