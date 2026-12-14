@@ -1643,3 +1643,114 @@ body {
     grid-template-columns: 1fr;
   }
 }
+.download-archive-box {
+  background-color: #121212;
+  border: 1px solid #2a2a2a;
+  border-left: 4px solid #ff6b00;
+  border-radius: 6px;
+  padding: 20px 24px;
+  margin: 28px 0;
+  color: #f0f0f0;
+}
+
+.download-header .archive-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #ff6b00;
+  background: rgba(255, 107, 0, 0.12);
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin-bottom: 8px;
+}
+
+.download-header h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.15rem;
+  color: #ffffff;
+}
+
+.download-header p {
+  margin: 0 0 18px 0;
+  font-size: 0.88rem;
+  color: #a0a0a0;
+  line-height: 1.5;
+}
+
+.download-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.download-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  border-radius: 5px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+.download-card:hover {
+  border-color: #ff6b00;
+  background-color: #201a16;
+  transform: translateY(-2px);
+}
+
+.file-badge {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff6b00;
+  color: #0d0d0d;
+  font-weight: 800;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+
+.file-info {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.file-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-desc {
+  font-size: 0.78rem;
+  color: #999999;
+  margin-top: 3px;
+}
+
+.download-action {
+  flex-shrink: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #ff6b00;
+  padding: 5px 10px;
+  border: 1px solid rgba(255, 107, 0, 0.4);
+  border-radius: 4px;
+}
+
+.download-card:hover .download-action {
+  background-color: #ff6b00;
+  color: #0d0d0d;
+}
