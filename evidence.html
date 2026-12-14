@@ -316,34 +316,48 @@
           <a href="week-05.html" class="btn btn-outline">Open Full Week 05 Page →</a>
         </div>
       </section>
-<section class="download-archive-box">
-  <div class="download-header">
-    <span class="archive-tag">DATA & WORKBOOK ARCHIVE</span>
-    <h3>原始数据集与 Tableau 工作簿下载</h3>
-    <p>包含 Spotify 全球、日本及英国周榜清洗合并数据集，以及用于构建分析图表的 Tableau 原始工作簿文件。</p>
-  </div>
 
-  <div class="download-grid">
-    <!-- Tableau 文件下载卡片 -->
-    <a href="assetdata/Book1.twb" download="Book1.twb" class="download-card">
-      <div class="file-badge">TWB</div>
-      <div class="file-info">
-        <span class="file-name">Book1.twb</span>
-        <span class="file-desc">Tableau Workbook · 可视化分析看板源文件</span>
+  <div style="background:#121212; border:1px solid #2a2a2a; border-left:4px solid #ff6b00; border-radius:6px; padding:20px 24px; margin:28px 0; color:#f0f0f0; font-family:inherit;">
+  <span style="display:inline-block; font-size:12px; font-weight:700; letter-spacing:0.08em; color:#ff6b00; background:rgba(255,107,0,0.12); padding:3px 8px; border-radius:3px; margin-bottom:8px;">
+    DATA &amp; WORKBOOK ARCHIVE
+  </span>
+  <h3 style="margin:0 0 6px 0; font-size:18px; color:#ffffff;">
+    Raw Dataset &amp; Tableau Workbook Downloads
+  </h3>
+  <p style="margin:0 0 18px 0; font-size:14px; color:#a0a0a0; line-height:1.5;">
+    Access the merged Spotify weekly chart dataset (Global, Japan, and UK) alongside the original Tableau workbook used to build the visualisations.
+  </p>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px;">
+    <!-- Tableau Workbook Card (add ../ before assetdata if evidence.html is inside a subfolder) -->
+    <a href="assetdata/Book1.twb" download="Book1.twb" style="display:flex; align-items:center; gap:14px; padding:14px 16px; background:#1a1a1a; border:1px solid #333333; border-radius:5px; text-decoration:none; color:#ffffff;">
+      <div style="flex-shrink:0; width:44px; height:44px; display:flex; align-items:center; justify-content:center; background:#ff6b00; color:#0d0d0d; font-weight:800; font-size:13px; border-radius:4px;">
+        TWB
       </div>
-      <span class="download-action">下载 ↓</span>
+      <div style="display:flex; flex-direction:column; flex-grow:1; min-width:0;">
+        <span style="font-size:15px; font-weight:600; color:#ffffff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Book1.twb</span>
+        <span style="font-size:12px; color:#999999; margin-top:3px;">Tableau Workbook · Visualisation Source File</span>
+      </div>
+      <span style="flex-shrink:0; font-size:13px; font-weight:600; color:#ff6b00; padding:5px 10px; border:1px solid rgba(255,107,0,0.4); border-radius:4px;">
+        Download ↓
+      </span>
     </a>
 
-    <!-- CSV 数据集下载卡片 -->
-    <a href="assetdata/global%2Bjp%2Ben%20-%20all.csv" download="global+jp+en - all.csv" class="download-card">
-      <div class="file-badge">CSV</div>
-      <div class="file-info">
-        <span class="file-name">global+jp+en - all.csv</span>
-        <span class="file-desc">Dataset · Global / JP / UK 周榜合并原始数据</span>
+    <!-- CSV Dataset Card (verify uppercase/lowercase 'All.csv' vs 'all.csv' in your folder) -->
+    <a href="assetdata/global%2Bjp%2Ben%20-%20All.csv" download="global+jp+en - All.csv" style="display:flex; align-items:center; gap:14px; padding:14px 16px; background:#1a1a1a; border:1px solid #333333; border-radius:5px; text-decoration:none; color:#ffffff;">
+      <div style="flex-shrink:0; width:44px; height:44px; display:flex; align-items:center; justify-content:center; background:#ff6b00; color:#0d0d0d; font-weight:800; font-size:13px; border-radius:4px;">
+        CSV
       </div>
-      <span class="download-action">下载 ↓</span>
+      <div style="display:flex; flex-direction:column; flex-grow:1; min-width:0;">
+        <span style="font-size:15px; font-weight:600; color:#ffffff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">global+jp+en - All.csv</span>
+        <span style="font-size:12px; color:#999999; margin-top:3px;">Dataset · Merged Global / JP / UK Weekly Charts</span>
+      </div>
+      <span style="flex-shrink:0; font-size:13px; font-weight:600; color:#ff6b00; padding:5px 10px; border:1px solid rgba(255,107,0,0.4); border-radius:4px;">
+        Download ↓
+      </span>
     </a>
   </div>
+</div>
 </section>
       <!-- 02 / Spotify 数据处理与 Tableau 可视化 -->
       <section id="sec-spotify" class="content-section">
